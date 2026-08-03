@@ -1,0 +1,1792 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>South Region — 6-Month Business Review (Feb–Jul 2026)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+:root {
+  --navy:#0B1F3A; --navy-light:#14315C; --teal:#0EA5A0; --amber:#E8A93E;
+  --green:#1F9D55; --yellow:#D9A62B; --orange:#E8622C; --red:#D64545;
+  --bg:#F5F6F8; --card:#FFFFFF; --border:#E3E6EB; --text:#1A2233; --text-muted:#5B6472;
+}
+* { box-sizing:border-box; }
+body {
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+  font-size:14px; line-height:1.5;
+}
+h1,h2,h3,.num-display { font-family:Georgia,"Times New Roman",serif; }
+a { color:var(--teal); }
+.topbar {
+  position:sticky; top:0; z-index:50; background:var(--navy); color:#fff;
+  padding:14px 28px; display:flex; align-items:center; justify-content:space-between;
+  box-shadow:0 2px 10px rgba(0,0,0,.15);
+}
+.topbar .brand { font-family:Georgia,serif; font-size:17px; letter-spacing:.3px; }
+.topbar .brand small { display:block; font-family:"Segoe UI",sans-serif; font-size:11px; color:#9FB3D6; font-weight:400; }
+.nav { display:flex; gap:2px; flex-wrap:wrap; }
+.nav a {
+  color:#C9D6EC; text-decoration:none; font-size:11.5px; padding:6px 9px; border-radius:4px;
+}
+.nav a:hover { background:var(--navy-light); color:#fff; }
+.wrap { max-width:1180px; margin:0 auto; padding:0 28px 60px; }
+.page { padding-top:34px; scroll-margin-top:74px; }
+.page-eyebrow { color:var(--teal); font-size:12px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; margin-bottom:4px; }
+.page-title { font-size:22px; margin:0 0 4px; color:var(--navy); }
+.page-sub { color:var(--text-muted); font-size:12.5px; margin-bottom:20px; }
+.card {
+  background:var(--card); border:1px solid var(--border); border-radius:10px;
+  padding:20px 22px; margin-bottom:18px; box-shadow:0 1px 3px rgba(20,30,60,.04);
+}
+.card h3 { margin:0 0 14px; font-size:14.5px; color:var(--navy); border-bottom:2px solid var(--border); padding-bottom:8px; }
+.grid-4 { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:18px; }
+.grid-2 { display:grid; grid-template-columns:1.3fr 1fr; gap:18px; }
+@media (max-width:900px) { .grid-4 { grid-template-columns:repeat(2,1fr); } .grid-2 { grid-template-columns:1fr; } }
+.stat-card {
+  background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px 18px;
+  border-top:3px solid var(--teal);
+}
+.stat-card .label { font-size:11px; text-transform:uppercase; letter-spacing:.6px; color:var(--text-muted); font-weight:600; }
+.stat-card .value { font-size:24px; color:var(--navy); margin:6px 0 2px; }
+.stat-card .foot { font-size:11.5px; color:var(--text-muted); }
+table { width:100%; border-collapse:collapse; font-size:12.6px; }
+th {
+  text-align:left; background:var(--navy); color:#fff; padding:8px 10px; font-size:11px;
+  text-transform:uppercase; letter-spacing:.4px; position:sticky; top:0;
+}
+td { padding:7px 10px; border-bottom:1px solid var(--border); }
+tr:nth-child(even) td { background:#FAFBFC; }
+.table-scroll { overflow-x:auto; }
+.num { text-align:right; font-variant-numeric:tabular-nums; }
+.num-pos { color:var(--green); font-weight:600; }
+.num-neg { color:var(--red); font-weight:600; }
+.ao-name { font-weight:600; color:var(--navy); }
+.total-row td { background:#EEF2F8 !important; font-weight:700; border-top:2px solid var(--navy-light); }
+.top10 td { background:#FFF6EC !important; }
+.highlight-num { color:var(--teal); font-weight:700; }
+.comment-row td { background:#F7F8FA !important; color:var(--text-muted); font-size:11.6px; font-style:italic; padding:4px 10px 12px; border-bottom:1px solid var(--border); }
+.badge { display:inline-block; padding:3px 9px; border-radius:20px; font-size:11px; font-weight:600; white-space:nowrap; }
+.badge-sm { padding:2px 7px; font-size:10.5px; }
+.badge-green { background:#E5F6EC; color:#177A43; }
+.badge-yellow { background:#FBF1DA; color:#93701A; }
+.badge-orange { background:#FCE9E0; color:#B84A20; }
+.badge-red { background:#FBE4E4; color:#A8302F; }
+.badge-teal { background:#DFF5F3; color:#0B7873; }
+.badge-grey { background:#ECEEF1; color:#5B6472; }
+.tag { padding:2px 8px; border-radius:4px; font-size:10.5px; font-weight:700; letter-spacing:.3px; }
+.tag-core { background:#DFF5F3; color:#0B7873; }
+.tag-ret { background:#FDEEDA; color:#B36A16; }
+ul.insight-list { margin:0; padding-left:18px; }
+ul.insight-list li { margin-bottom:8px; }
+.verdict { margin-top:14px; padding:12px 16px; background:#0B1F3A; color:#fff; border-radius:8px; font-weight:600; font-size:13px;}
+.chart-box { position:relative; height:280px; }
+.svg-chart { width:100%; }
+.donut-wrap { display:flex; align-items:center; gap:22px; flex-wrap:wrap; justify-content:center; }
+.donut-legend { display:flex; flex-direction:column; gap:8px; }
+.donut-legend-item { font-size:12px; color:var(--text); display:flex; align-items:center; }
+.donut-legend-item b { margin-left:6px; color:var(--navy); }
+.stack-row { display:flex; align-items:center; gap:10px; margin-bottom:6px; }
+.stack-label { width:130px; font-size:11.5px; font-weight:600; color:var(--navy); flex-shrink:0; }
+.stack-track { flex:1; height:16px; border-radius:4px; overflow:hidden; display:flex; background:#EEF0F3; }
+.stack-core { background:var(--teal); }
+.stack-ret { background:var(--amber); }
+.stack-pct { width:60px; font-size:11px; color:var(--text-muted); text-align:right; flex-shrink:0; }
+.legend-row { display:flex; gap:18px; font-size:11.5px; color:var(--text-muted); margin-top:10px; }
+.legend-dot { display:inline-block; width:10px; height:10px; border-radius:2px; margin-right:5px; }
+.heat-cell { text-align:center; font-weight:700; font-size:11.5px; }
+.sparkline { display:inline-flex; align-items:flex-end; gap:2px; height:30px; }
+.spark-bar { width:6px; border-radius:1px; display:inline-block; }
+.matrix-wrap { position:relative; height:420px; background:
+    linear-gradient(to right, transparent 0, transparent calc(var(--tx) - .5px), #D8DEE8 calc(var(--tx) - .5px), #D8DEE8 calc(var(--tx) + .5px), transparent calc(var(--tx) + .5px)),
+    linear-gradient(to top, transparent 0, transparent calc(var(--ty) - .5px), #D8DEE8 calc(var(--ty) - .5px), #D8DEE8 calc(var(--ty) + .5px), transparent calc(var(--ty) + .5px));
+  border:1px solid var(--border); border-radius:8px; }
+.matrix-dot { position:absolute; width:11px; height:11px; border-radius:50%; transform:translate(-50%,-50%); box-shadow:0 0 0 2px #fff; cursor:default; }
+.matrix-dot:hover .matrix-dot-label { opacity:1; }
+.matrix-dot-label { position:absolute; top:-22px; left:50%; transform:translateX(-50%); background:var(--navy); color:#fff;
+  padding:2px 7px; border-radius:4px; font-size:10.5px; white-space:nowrap; opacity:0; transition:opacity .15s; pointer-events:none; }
+.matrix-axis-label { position:absolute; font-size:10.5px; color:var(--text-muted); font-weight:600; }
+.quad-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px; }
+@media (max-width:700px) { .quad-grid { grid-template-columns:1fr; } }
+.quad-card { background:#FAFBFC; border:1px solid var(--border); border-left:4px solid; border-radius:6px; padding:12px 14px; }
+.quad-head { font-weight:700; font-size:12.5px; color:var(--navy); margin-bottom:4px; }
+.quad-dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; }
+.quad-def { font-size:11px; color:var(--text-muted); margin-bottom:6px; }
+.quad-aos { font-size:11.5px; }
+.ceo-para p { margin:0 0 14px; font-size:13.5px; line-height:1.7; }
+.ceo-actions { margin:0; padding-left:20px; }
+.ceo-actions li { margin-bottom:8px; font-size:13px; }
+footer { text-align:center; color:var(--text-muted); font-size:11.5px; padding:30px 0 10px; }
+.hero { background:linear-gradient(135deg, var(--navy) 0%, #1B3A63 100%); color:#fff; padding:46px 28px 40px; }
+.hero-inner { max-width:1180px; margin:0 auto; }
+.hero .eyebrow { color:#7FD1CC; font-weight:700; letter-spacing:1.5px; font-size:12px; text-transform:uppercase; }
+.hero h1 { font-size:34px; margin:8px 0 6px; }
+.hero .period { color:#B9C6DE; font-size:14px; margin-bottom:22px; }
+.hero-stats { display:flex; gap:34px; flex-wrap:wrap; }
+.hero-stat .v { font-size:26px; font-weight:700; }
+.hero-stat .l { font-size:11px; color:#9FB3D6; text-transform:uppercase; letter-spacing:.5px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="brand">SOUTH REGION REVIEW<small>Impact of Top-Up &amp; Repeat on Core Loan Business</small></div>
+  <nav class="nav">
+    <a href="#p1">P1 Summary</a><a href="#p2">P2 Trend</a><a href="#p3">P3 Dependency</a><a href="#p4">P4 Mix</a>
+    <a href="#p5">P5 Retention</a><a href="#p6">P6 Champions</a><a href="#p7">P7 Heatmap</a><a href="#p8">P8 MoM</a>
+    <a href="#p9">P9 Risk</a><a href="#p10">P10 Opportunity</a><a href="#p11">P11 CEO</a><a href="#p12">P12 Matrix</a>
+  </nav>
+</div>
+
+<div class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Executive Business Review</div>
+    <h1>South Region — Six-Month Trend</h1>
+    <div class="period">February – July 2026 &nbsp;|&nbsp; Business Mix &middot; Product Dependency &middot; AO Performance &middot; Executive Insights</div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="v">₹79.30 Cr</div><div class="l">Total Business</div></div>
+      <div class="hero-stat"><div class="v">63.0%</div><div class="l">Core Loan Share</div></div>
+      <div class="hero-stat"><div class="v">37.0%</div><div class="l">Retention Share</div></div>
+      <div class="hero-stat"><div class="v">16</div><div class="l">Area Offices</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap">
+
+<!-- ================= PAGE 1 ================= -->
+<section class="page" id="p1">
+  <div class="page-eyebrow">Page 1</div>
+  <h2 class="page-title">Executive Summary</h2>
+  <div class="page-sub">Business Mix &middot; Product Dependency &middot; AO Performance &middot; Executive Insights</div>
+
+  <div class="grid-4">
+    <div class="stat-card"><div class="label">Total Business</div><div class="value">₹79.30 Cr</div><div class="foot">Across 4,523 disbursed loans</div></div>
+    <div class="stat-card"><div class="label">Core Loan Business</div><div class="value">₹50.00 Cr</div><div class="foot">Super • Welcome • Smart • MLAP</div></div>
+    <div class="stat-card"><div class="label">Retention Business</div><div class="value">₹29.30 Cr</div><div class="foot">Top-Up • Repeat</div></div>
+    <div class="stat-card"><div class="label">Avg Monthly Business</div><div class="value">₹13.22 Cr</div><div class="foot">6-month run rate</div></div>
+  </div>
+  <div class="grid-4">
+    <div class="stat-card"><div class="label">Core Loan %</div><div class="value">63.0%</div><div class="foot">Fresh customer sourcing share</div></div>
+    <div class="stat-card"><div class="label">Retention %</div><div class="value">37.0%</div><div class="foot">7 AOs above the 50% line</div></div>
+    <div class="stat-card"><div class="label">Total Area Offices</div><div class="value">16</div><div class="foot">15 at scale • 1 new (Dharwad)</div></div>
+    <div class="stat-card"><div class="label">Core Trend (H2 vs H1)</div><div class="value num-pos">2.6%</div><div class="foot">▲ Core dependency improving</div></div>
+  </div>
+
+  <div class="grid-2">
+    <div class="card">
+      <h3>Executive Insights</h3>
+      <ul class="insight-list"><li>▪  Core Loan contributes 63.0% of South Region business — ₹50.00 Cr of ₹79.30 Cr.</li><li>▪  Retention (Top-Up + Repeat) contributes 37.0% — ₹29.30 Cr, of which Repeat alone is ₹18.46 Cr.</li><li>▪  7 Area Offices depend more than 50% on Retention business — a fresh-acquisition red flag.</li><li>▪  6 Area Offices maintain healthy Core Loan sourcing (Core &gt; 70%).</li><li>▪  Overall dependency trend is IMPROVING: Core share moved from 61.7% (Feb–Apr) to 64.4% (May–Jul), a change of +2.6%.</li><li>▪  Highest Retention dependency: Maddur at 61.4% • Strongest Core sourcing (₹1 Cr+ AOs): HSR Layout at 93.3%.</li><li>▪  Peak month Mar-26 (₹15.13 Cr); weakest Apr-26 (₹11.55 Cr). Jul vs Feb: +2.3%.</li></ul>
+      <div class="verdict">VERDICT: Core-led but retention-reliant — 7 of 16 AOs need fresh-sourcing intervention.</div>
+    </div>
+    <div class="card">
+      <h3>Business Mix by Product</h3>
+      <div class="donut-wrap">
+      <svg width="220" height="220" viewBox="0 0 220 220">
+        <circle cx="110.0" cy="110.0" r="91.0" fill="none" stroke="#EEF0F3" stroke-width="34"/>
+        <circle cx="110.0" cy="110.0" r="91.0" fill="none" stroke="#0EA5A0" stroke-width="34" stroke-dasharray="203.35 368.42" stroke-dashoffset="0.00" transform="rotate(-90 110.0 110.0)"/><circle cx="110.0" cy="110.0" r="91.0" fill="none" stroke="#7FD1CC" stroke-width="34" stroke-dasharray="19.79 551.98" stroke-dashoffset="-203.35" transform="rotate(-90 110.0 110.0)"/><circle cx="110.0" cy="110.0" r="91.0" fill="none" stroke="#14315C" stroke-width="34" stroke-dasharray="132.49 439.28" stroke-dashoffset="-223.14" transform="rotate(-90 110.0 110.0)"/><circle cx="110.0" cy="110.0" r="91.0" fill="none" stroke="#8CA0C4" stroke-width="34" stroke-dasharray="4.87 566.90" stroke-dashoffset="-355.63" transform="rotate(-90 110.0 110.0)"/><circle cx="110.0" cy="110.0" r="91.0" fill="none" stroke="#E8A93E" stroke-width="34" stroke-dasharray="78.21 493.56" stroke-dashoffset="-360.50" transform="rotate(-90 110.0 110.0)"/><circle cx="110.0" cy="110.0" r="91.0" fill="none" stroke="#E8622C" stroke-width="34" stroke-dasharray="133.06 438.71" stroke-dashoffset="-438.71" transform="rotate(-90 110.0 110.0)"/>
+      </svg>
+      <div class="donut-legend"><div class="donut-legend-item"><span class="legend-dot" style="background:#0EA5A0"></span>Super Loan <b>35.6%</b></div><div class="donut-legend-item"><span class="legend-dot" style="background:#7FD1CC"></span>Welcome Loan <b>3.5%</b></div><div class="donut-legend-item"><span class="legend-dot" style="background:#14315C"></span>Smart Loan <b>23.2%</b></div><div class="donut-legend-item"><span class="legend-dot" style="background:#8CA0C4"></span>MLAP <b>0.9%</b></div><div class="donut-legend-item"><span class="legend-dot" style="background:#E8A93E"></span>Top Up <b>13.7%</b></div><div class="donut-legend-item"><span class="legend-dot" style="background:#E8622C"></span>Repeat <b>23.3%</b></div></div>
+    </div>
+      <div class="table-scroll" style="margin-top:14px;">
+        <table><thead><tr><th>Product</th><th>Category</th><th class="num">Amount</th></tr></thead>
+        <tbody><tr>
+        <td>Super Loan</td>
+        <td><span class="tag tag-core">Core</span></td>
+        <td class="num">₹28,20,35,000</td>
+      </tr><tr>
+        <td>Welcome Loan</td>
+        <td><span class="tag tag-core">Core</span></td>
+        <td class="num">₹2,74,45,000</td>
+      </tr><tr>
+        <td>Smart Loan</td>
+        <td><span class="tag tag-core">Core</span></td>
+        <td class="num">₹18,37,55,000</td>
+      </tr><tr>
+        <td>MLAP</td>
+        <td><span class="tag tag-core">Core</span></td>
+        <td class="num">₹67,50,000</td>
+      </tr><tr>
+        <td>Top Up</td>
+        <td><span class="tag tag-ret">Retention</span></td>
+        <td class="num">₹10,84,70,000</td>
+      </tr><tr>
+        <td>Repeat</td>
+        <td><span class="tag tag-ret">Retention</span></td>
+        <td class="num">₹18,45,50,000</td>
+      </tr></tbody></table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+<section class="page" id="p2">
+  <div class="page-eyebrow">Page 2</div>
+  <h2 class="page-title">Six-Month Business Trend</h2>
+  <div class="page-sub">Monthly Business Summary &middot; Business Mix Movement</div>
+  <div class="card">
+    <h3>Core Loan vs Retention (₹ Cr) — Feb to Jul 2026</h3>
+    <div class="svg-chart">
+      <svg viewBox="0 0 760 280" width="100%" height="280" preserveAspectRatio="xMidYMid meet">
+        <line x1="46" y1="248.0" x2="740" y2="248.0" stroke="#EEF0F3" stroke-width="1"/><text x="38" y="252.0" text-anchor="end" font-size="10" fill="#5B6472">0.0</text><line x1="46" y1="191.0" x2="740" y2="191.0" stroke="#EEF0F3" stroke-width="1"/><text x="38" y="195.0" text-anchor="end" font-size="10" fill="#5B6472">14.4</text><line x1="46" y1="134.0" x2="740" y2="134.0" stroke="#EEF0F3" stroke-width="1"/><text x="38" y="138.0" text-anchor="end" font-size="10" fill="#5B6472">28.7</text><line x1="46" y1="77.0" x2="740" y2="77.0" stroke="#EEF0F3" stroke-width="1"/><text x="38" y="81.0" text-anchor="end" font-size="10" fill="#5B6472">43.1</text><line x1="46" y1="20.0" x2="740" y2="20.0" stroke="#EEF0F3" stroke-width="1"/><text x="38" y="24.0" text-anchor="end" font-size="10" fill="#5B6472">57.5</text><path d="M 46.0 214.0 L 161.7 213.1 L 277.3 220.5 L 393.0 212.5 L 508.7 215.0 L 624.3 214.8 L 740.0 49.7 L 740.0 248.0 L 46.0 248.0 Z" fill="#0EA5A0" opacity="0.10"/><path d="M 46.0 214.0 L 161.7 213.1 L 277.3 220.5 L 393.0 212.5 L 508.7 215.0 L 624.3 214.8 L 740.0 49.7" fill="none" stroke="#0EA5A0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46.0" cy="214.0" r="3.6" fill="#0EA5A0" stroke="#fff" stroke-width="1.4"/><circle cx="161.7" cy="213.1" r="3.6" fill="#0EA5A0" stroke="#fff" stroke-width="1.4"/><circle cx="277.3" cy="220.5" r="3.6" fill="#0EA5A0" stroke="#fff" stroke-width="1.4"/><circle cx="393.0" cy="212.5" r="3.6" fill="#0EA5A0" stroke="#fff" stroke-width="1.4"/><circle cx="508.7" cy="215.0" r="3.6" fill="#0EA5A0" stroke="#fff" stroke-width="1.4"/><circle cx="624.3" cy="214.8" r="3.6" fill="#0EA5A0" stroke="#fff" stroke-width="1.4"/><circle cx="740.0" cy="49.7" r="3.6" fill="#0EA5A0" stroke="#fff" stroke-width="1.4"/><path d="M 46.0 231.6 L 161.7 222.9 L 277.3 229.7 L 393.0 230.8 L 508.7 227.1 L 624.3 229.7 L 740.0 131.8 L 740.0 248.0 L 46.0 248.0 Z" fill="#E8A93E" opacity="0.10"/><path d="M 46.0 231.6 L 161.7 222.9 L 277.3 229.7 L 393.0 230.8 L 508.7 227.1 L 624.3 229.7 L 740.0 131.8" fill="none" stroke="#E8A93E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="46.0" cy="231.6" r="3.6" fill="#E8A93E" stroke="#fff" stroke-width="1.4"/><circle cx="161.7" cy="222.9" r="3.6" fill="#E8A93E" stroke="#fff" stroke-width="1.4"/><circle cx="277.3" cy="229.7" r="3.6" fill="#E8A93E" stroke="#fff" stroke-width="1.4"/><circle cx="393.0" cy="230.8" r="3.6" fill="#E8A93E" stroke="#fff" stroke-width="1.4"/><circle cx="508.7" cy="227.1" r="3.6" fill="#E8A93E" stroke="#fff" stroke-width="1.4"/><circle cx="624.3" cy="229.7" r="3.6" fill="#E8A93E" stroke="#fff" stroke-width="1.4"/><circle cx="740.0" cy="131.8" r="3.6" fill="#E8A93E" stroke="#fff" stroke-width="1.4"/><text x="46.0" y="272" text-anchor="middle" font-size="10" fill="#5B6472">Feb-26</text><text x="161.7" y="272" text-anchor="middle" font-size="10" fill="#5B6472">Mar-26</text><text x="277.3" y="272" text-anchor="middle" font-size="10" fill="#5B6472">Apr-26</text><text x="393.0" y="272" text-anchor="middle" font-size="10" fill="#5B6472">May-26</text><text x="508.7" y="272" text-anchor="middle" font-size="10" fill="#5B6472">Jun-26</text><text x="624.3" y="272" text-anchor="middle" font-size="10" fill="#5B6472">Jul-26</text><text x="740.0" y="272" text-anchor="middle" font-size="10" fill="#5B6472">TOTAL / AVG</text>
+      </svg>
+      <div class="legend-row" style="justify-content:center;"><span class="legend-dot" style="background:#0EA5A0"></span>Core Loan (₹ Cr)&nbsp;&nbsp;<span class="legend-dot" style="background:#E8A93E"></span>Retention (₹ Cr)&nbsp;&nbsp;</div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>Monthly Business Summary</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Month</th><th class="num">Core Loan (₹ Cr)</th><th class="num">Retention (₹ Cr)</th>
+        <th class="num">Monthly Total (₹ Cr)</th><th class="num">MoM Growth %</th><th class="num">Core %</th><th class="num">Retention %</th></tr></thead>
+      <tbody><tr>
+        <td>Feb-26</td>
+        <td class="num">₹8.59 Cr</td>
+        <td class="num">₹4.13 Cr</td>
+        <td class="num">₹12.71 Cr</td>
+        <td class="num num-pos">—</td>
+        <td class="num">67.5%</td>
+        <td class="num">32.5%</td>
+      </tr><tr>
+        <td>Mar-26</td>
+        <td class="num">₹8.80 Cr</td>
+        <td class="num">₹6.34 Cr</td>
+        <td class="num">₹15.13 Cr</td>
+        <td class="num num-pos">19.0%</td>
+        <td class="num">58.1%</td>
+        <td class="num">41.9%</td>
+      </tr><tr>
+        <td>Apr-26</td>
+        <td class="num">₹6.94 Cr</td>
+        <td class="num">₹4.61 Cr</td>
+        <td class="num">₹11.55 Cr</td>
+        <td class="num num-neg">-23.7%</td>
+        <td class="num">60.1%</td>
+        <td class="num">39.9%</td>
+      </tr><tr>
+        <td>May-26</td>
+        <td class="num">₹8.96 Cr</td>
+        <td class="num">₹4.33 Cr</td>
+        <td class="num">₹13.30 Cr</td>
+        <td class="num num-pos">15.1%</td>
+        <td class="num">67.4%</td>
+        <td class="num">32.6%</td>
+      </tr><tr>
+        <td>Jun-26</td>
+        <td class="num">₹8.33 Cr</td>
+        <td class="num">₹5.27 Cr</td>
+        <td class="num">₹13.60 Cr</td>
+        <td class="num num-pos">2.3%</td>
+        <td class="num">61.2%</td>
+        <td class="num">38.8%</td>
+      </tr><tr>
+        <td>Jul-26</td>
+        <td class="num">₹8.38 Cr</td>
+        <td class="num">₹4.62 Cr</td>
+        <td class="num">₹13.00 Cr</td>
+        <td class="num num-neg">-4.4%</td>
+        <td class="num">64.5%</td>
+        <td class="num">35.5%</td>
+      </tr><tr>
+        <td>TOTAL / AVG</td>
+        <td class="num">₹50.00 Cr</td>
+        <td class="num">₹29.30 Cr</td>
+        <td class="num">₹79.30 Cr</td>
+        <td class="num num-pos">2.3%</td>
+        <td class="num">63.0%</td>
+        <td class="num">37.0%</td>
+      </tr></tbody>
+    </table></div>
+    <ul class="insight-list" style="margin-top:14px;"><li>Monthly total swung from a peak of ₹15.13 Cr in Mar-26 to a low of ₹11.55 Cr in Apr-26.</li><li>Retention share peaked at 41.9% in Mar-26 and eased to 35.5% by Jul-26 — Core sourcing is recovering.</li></ul>
+  </div>
+</section>
+
+<!-- ================= PAGE 3 ================= -->
+<section class="page" id="p3">
+  <div class="page-eyebrow">Page 3</div>
+  <h2 class="page-title">Area Office Dependency Analysis</h2>
+  <div class="page-sub">🟢 Core &gt;70% &nbsp; 🟡 Core 50–70% &nbsp; 🟠 Retention 40–50% &nbsp; 🔴 Retention &gt;50%</div>
+  <div class="card">
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Area Office</th><th class="num">Core Loan (₹)</th><th class="num">Retention (₹)</th>
+        <th class="num">Total (₹)</th><th class="num">Core %</th><th class="num">Retention %</th><th>Classification</th>
+        <th class="num">Loans</th><th class="num">Avg Ticket (₹)</th><th class="num">Core Trend Δ</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td class="ao-name">Maddur</td>
+        <td class="num">₹2,24,25,000</td>
+        <td class="num">₹3,56,65,000</td>
+        <td class="num">₹5,80,90,000</td>
+        <td class="num">38.6%</td>
+        <td class="num">61.4%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">339</td>
+        <td class="num">₹1,71,357</td>
+        <td class="num num-pos">9.1%</td>
+      </tr><tr>
+        <td>2</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="num">₹1,53,00,000</td>
+        <td class="num">₹2,22,15,000</td>
+        <td class="num">₹3,75,15,000</td>
+        <td class="num">40.8%</td>
+        <td class="num">59.2%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">274</td>
+        <td class="num">₹1,36,916</td>
+        <td class="num num-pos">3.4%</td>
+      </tr><tr>
+        <td>3</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="num">₹2,53,10,000</td>
+        <td class="num">₹3,67,05,000</td>
+        <td class="num">₹6,20,15,000</td>
+        <td class="num">40.8%</td>
+        <td class="num">59.2%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">372</td>
+        <td class="num">₹1,66,707</td>
+        <td class="num num-neg">-13.0%</td>
+      </tr><tr>
+        <td>4</td>
+        <td class="ao-name">Tumakuru</td>
+        <td class="num">₹67,25,000</td>
+        <td class="num">₹92,70,000</td>
+        <td class="num">₹1,59,95,000</td>
+        <td class="num">42.0%</td>
+        <td class="num">58.0%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">102</td>
+        <td class="num">₹1,56,814</td>
+        <td class="num num-neg">-11.1%</td>
+      </tr><tr>
+        <td>5</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="num">₹1,76,60,000</td>
+        <td class="num">₹1,96,55,000</td>
+        <td class="num">₹3,73,15,000</td>
+        <td class="num">47.3%</td>
+        <td class="num">52.7%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">222</td>
+        <td class="num">₹1,68,086</td>
+        <td class="num num-neg">-2.7%</td>
+      </tr><tr>
+        <td>6</td>
+        <td class="ao-name">Davangere</td>
+        <td class="num">₹4,12,25,000</td>
+        <td class="num">₹4,44,80,000</td>
+        <td class="num">₹8,57,05,000</td>
+        <td class="num">48.1%</td>
+        <td class="num">51.9%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">537</td>
+        <td class="num">₹1,59,600</td>
+        <td class="num num-pos">2.8%</td>
+      </tr><tr>
+        <td>7</td>
+        <td class="ao-name">Bellary</td>
+        <td class="num">₹1,91,30,000</td>
+        <td class="num">₹2,06,10,000</td>
+        <td class="num">₹3,97,40,000</td>
+        <td class="num">48.1%</td>
+        <td class="num">51.9%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">244</td>
+        <td class="num">₹1,62,869</td>
+        <td class="num num-neg">-7.4%</td>
+      </tr><tr>
+        <td>8</td>
+        <td class="ao-name">T Narasipura</td>
+        <td class="num">₹2,18,35,000</td>
+        <td class="num">₹2,05,10,000</td>
+        <td class="num">₹4,23,45,000</td>
+        <td class="num">51.6%</td>
+        <td class="num">48.4%</td>
+        <td><span class="badge badge-orange">🟠 Moderate Retention</span></td>
+        <td class="num">294</td>
+        <td class="num">₹1,44,031</td>
+        <td class="num num-pos">22.4%</td>
+      </tr><tr>
+        <td>9</td>
+        <td class="ao-name">Ramanagara</td>
+        <td class="num">₹2,33,65,000</td>
+        <td class="num">₹1,38,10,000</td>
+        <td class="num">₹3,71,75,000</td>
+        <td class="num">62.9%</td>
+        <td class="num">37.1%</td>
+        <td><span class="badge badge-yellow">🟡 Balanced</span></td>
+        <td class="num">207</td>
+        <td class="num">₹1,79,589</td>
+        <td class="num num-neg">-5.9%</td>
+      </tr><tr>
+        <td>10</td>
+        <td class="ao-name">Chitradurga</td>
+        <td class="num">₹3,52,60,000</td>
+        <td class="num">₹1,89,75,000</td>
+        <td class="num">₹5,42,35,000</td>
+        <td class="num">65.0%</td>
+        <td class="num">35.0%</td>
+        <td><span class="badge badge-yellow">🟡 Balanced</span></td>
+        <td class="num">350</td>
+        <td class="num">₹1,54,957</td>
+        <td class="num num-neg">-14.4%</td>
+      </tr><tr>
+        <td>11</td>
+        <td class="ao-name">Vijayanagar</td>
+        <td class="num">₹2,98,40,000</td>
+        <td class="num">₹1,19,00,000</td>
+        <td class="num">₹4,17,40,000</td>
+        <td class="num">71.5%</td>
+        <td class="num">28.5%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">206</td>
+        <td class="num">₹2,02,621</td>
+        <td class="num num-pos">29.1%</td>
+      </tr><tr>
+        <td>12</td>
+        <td class="ao-name">Mysore</td>
+        <td class="num">₹3,56,55,000</td>
+        <td class="num">₹1,28,60,000</td>
+        <td class="num">₹4,85,15,000</td>
+        <td class="num">73.5%</td>
+        <td class="num">26.5%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">240</td>
+        <td class="num">₹2,02,146</td>
+        <td class="num num-pos">9.7%</td>
+      </tr><tr>
+        <td>13</td>
+        <td class="ao-name">Hubballi</td>
+        <td class="num">₹2,69,80,000</td>
+        <td class="num">₹91,35,000</td>
+        <td class="num">₹3,61,15,000</td>
+        <td class="num">74.7%</td>
+        <td class="num">25.3%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">247</td>
+        <td class="num">₹1,46,215</td>
+        <td class="num num-pos">1.6%</td>
+      </tr><tr>
+        <td>14</td>
+        <td class="ao-name">Rammurthy Nagar</td>
+        <td class="num">₹1,92,95,000</td>
+        <td class="num">₹57,80,000</td>
+        <td class="num">₹2,50,75,000</td>
+        <td class="num">76.9%</td>
+        <td class="num">23.1%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">130</td>
+        <td class="num">₹1,92,885</td>
+        <td class="num num-neg">-0.9%</td>
+      </tr><tr>
+        <td>15</td>
+        <td class="ao-name">HSR Layout</td>
+        <td class="num">₹15,91,40,000</td>
+        <td class="num">₹1,14,50,000</td>
+        <td class="num">₹17,05,90,000</td>
+        <td class="num">93.3%</td>
+        <td class="num">6.7%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">752</td>
+        <td class="num">₹2,26,848</td>
+        <td class="num num-pos">1.2%</td>
+      </tr><tr>
+        <td>16</td>
+        <td class="ao-name">Dharwad</td>
+        <td class="num">₹8,40,000</td>
+        <td class="num">₹0</td>
+        <td class="num">₹8,40,000</td>
+        <td class="num">100.0%</td>
+        <td class="num">0.0%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">7</td>
+        <td class="num">₹1,20,000</td>
+        <td class="num num-pos">—</td>
+      </tr><tr class="total-row">
+    <td colspan="2">SOUTH REGION TOTAL</td>
+    <td class="num">₹49,99,85,000</td>
+    <td class="num">₹29,30,20,000</td>
+    <td class="num">₹79,30,05,000</td>
+    <td class="num">63.0%</td>
+    <td class="num">37.0%</td>
+    <td>—</td>
+    <td class="num">4,523</td>
+    <td class="num">₹1,75,327</td>
+    <td class="num">2.6%</td>
+  </tr></tbody>
+    </table></div>
+    <p style="margin-top:14px; font-size:12.5px;">Classification counts:   🟢 Healthy = 6     🟡 Balanced = 2     🟠 Moderate Retention = 1     🔴 High Retention Dependency = 7</p>
+    <p style="font-size:11.5px; color:var(--text-muted); font-style:italic;">Note: Dharwad is a newly opened Area Office with only 7 disbursements (₹0.08 Cr) in the window — its 100% Core share is not statistically meaningful and is excluded from ranking commentary.</p>
+  </div>
+</section>
+
+<!-- ================= PAGE 4 ================= -->
+<section class="page" id="p4">
+  <div class="page-eyebrow">Page 4</div>
+  <h2 class="page-title">Product Mix by Area Office</h2>
+  <div class="page-sub">100% Stacked Split, sorted by Retention % (highest at top)</div>
+  <div class="card">
+    <h3>Core vs Retention Split by AO</h3>
+    <div class="stack-row">
+        <div class="stack-label">Dharwad</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:100.00%"></div>
+          <div class="stack-seg stack-ret" style="width:0.00%"></div>
+        </div>
+        <div class="stack-pct">0% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">HSR Layout</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:93.29%"></div>
+          <div class="stack-seg stack-ret" style="width:6.71%"></div>
+        </div>
+        <div class="stack-pct">7% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Rammurthy Nagar</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:76.95%"></div>
+          <div class="stack-seg stack-ret" style="width:23.05%"></div>
+        </div>
+        <div class="stack-pct">23% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Hubballi</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:74.71%"></div>
+          <div class="stack-seg stack-ret" style="width:25.29%"></div>
+        </div>
+        <div class="stack-pct">25% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Mysore</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:73.49%"></div>
+          <div class="stack-seg stack-ret" style="width:26.51%"></div>
+        </div>
+        <div class="stack-pct">27% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Vijayanagar</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:71.49%"></div>
+          <div class="stack-seg stack-ret" style="width:28.51%"></div>
+        </div>
+        <div class="stack-pct">29% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Chitradurga</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:65.01%"></div>
+          <div class="stack-seg stack-ret" style="width:34.99%"></div>
+        </div>
+        <div class="stack-pct">35% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Ramanagara</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:62.85%"></div>
+          <div class="stack-seg stack-ret" style="width:37.15%"></div>
+        </div>
+        <div class="stack-pct">37% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">T Narasipura</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:51.56%"></div>
+          <div class="stack-seg stack-ret" style="width:48.44%"></div>
+        </div>
+        <div class="stack-pct">48% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Bellary</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:48.14%"></div>
+          <div class="stack-seg stack-ret" style="width:51.86%"></div>
+        </div>
+        <div class="stack-pct">52% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Davangere</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:48.10%"></div>
+          <div class="stack-seg stack-ret" style="width:51.90%"></div>
+        </div>
+        <div class="stack-pct">52% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">KR Nagar</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:47.33%"></div>
+          <div class="stack-seg stack-ret" style="width:52.67%"></div>
+        </div>
+        <div class="stack-pct">53% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Tumakuru</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:42.04%"></div>
+          <div class="stack-seg stack-ret" style="width:57.96%"></div>
+        </div>
+        <div class="stack-pct">58% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Kalaburagi</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:40.81%"></div>
+          <div class="stack-seg stack-ret" style="width:59.19%"></div>
+        </div>
+        <div class="stack-pct">59% ret</div>
+      </div><div class="stack-row">
+        <div class="stack-label">Belagavi</div>
+        <div class="stack-track">
+          <div class="stack-seg stack-core" style="width:40.78%"></div>
+          <div class="stack-seg stack-ret" style="width:59.22%"></div>
+        </div>
+        <div class="stack-pct">59% ret</div>
+      </div>
+    <div class="legend-row"><span><span class="legend-dot" style="background:var(--teal)"></span>Core Loan</span><span><span class="legend-dot" style="background:var(--amber)"></span>Retention</span></div>
+  </div>
+  <div class="grid-2">
+    <div class="card">
+      <h3>Product-Level Contribution (Feb–Jul 2026)</h3>
+      <div class="table-scroll"><table>
+        <thead><tr><th>Category</th><th>Product</th><th class="num">Amount (₹)</th><th class="num">Loans</th><th class="num">% of Total</th></tr></thead>
+        <tbody><tr class="">
+        <td><span class="tag tag-core">Core</span></td>
+        <td>Super Loan</td>
+        <td class="num">₹28,20,35,000</td>
+        <td class="num">1,693</td>
+        <td class="num">35.6%</td>
+      </tr><tr class="">
+        <td><span class="tag tag-core">Core</span></td>
+        <td>Welcome Loan</td>
+        <td class="num">₹2,74,45,000</td>
+        <td class="num">240</td>
+        <td class="num">3.5%</td>
+      </tr><tr class="">
+        <td><span class="tag tag-core">Core</span></td>
+        <td>Smart Loan</td>
+        <td class="num">₹18,37,55,000</td>
+        <td class="num">738</td>
+        <td class="num">23.2%</td>
+      </tr><tr class="">
+        <td><span class="tag tag-core">Core</span></td>
+        <td>MLAP</td>
+        <td class="num">₹67,50,000</td>
+        <td class="num">8</td>
+        <td class="num">0.9%</td>
+      </tr><tr class="">
+        <td><span class="tag tag-ret">Retention</span></td>
+        <td>Top Up</td>
+        <td class="num">₹10,84,70,000</td>
+        <td class="num">867</td>
+        <td class="num">13.7%</td>
+      </tr><tr class="">
+        <td><span class="tag tag-ret">Retention</span></td>
+        <td>Repeat</td>
+        <td class="num">₹18,45,50,000</td>
+        <td class="num">977</td>
+        <td class="num">23.3%</td>
+      </tr><tr class="total-row">
+        <td></td>
+        <td>TOTAL</td>
+        <td class="num">₹79,30,05,000</td>
+        <td class="num">4,523</td>
+        <td class="num">100.0%</td>
+      </tr></tbody>
+      </table></div>
+    </div>
+    <div class="card">
+      <h3>Product Contribution Share</h3>
+      <div class="svg-chart">
+      <svg viewBox="0 0 520 214" width="100%" height="214" preserveAspectRatio="xMidYMid meet"><text x="102" y="27.1" text-anchor="end" font-size="11.5" fill="#1A2233" font-weight="600">Super Loan</text><rect x="110" y="10" width="356.0" height="20" rx="4" fill="#EEF0F3"/><rect x="110" y="10" width="356.0" height="20" rx="4" fill="#0EA5A0"/><text x="474.0" y="27.1" font-size="11.5" fill="#1A2233" font-weight="700">35.6%</text><text x="102" y="61.1" text-anchor="end" font-size="11.5" fill="#1A2233" font-weight="600">Welcome Loan</text><rect x="110" y="44" width="356.0" height="20" rx="4" fill="#EEF0F3"/><rect x="110" y="44" width="35.0" height="20" rx="4" fill="#7FD1CC"/><text x="153.0" y="61.1" font-size="11.5" fill="#1A2233" font-weight="700">3.5%</text><text x="102" y="95.1" text-anchor="end" font-size="11.5" fill="#1A2233" font-weight="600">Smart Loan</text><rect x="110" y="78" width="356.0" height="20" rx="4" fill="#EEF0F3"/><rect x="110" y="78" width="232.0" height="20" rx="4" fill="#14315C"/><text x="350.0" y="95.1" font-size="11.5" fill="#1A2233" font-weight="700">23.2%</text><text x="102" y="129.1" text-anchor="end" font-size="11.5" fill="#1A2233" font-weight="600">MLAP</text><rect x="110" y="112" width="356.0" height="20" rx="4" fill="#EEF0F3"/><rect x="110" y="112" width="9.0" height="20" rx="4" fill="#8CA0C4"/><text x="127.0" y="129.1" font-size="11.5" fill="#1A2233" font-weight="700">0.9%</text><text x="102" y="163.1" text-anchor="end" font-size="11.5" fill="#1A2233" font-weight="600">Top Up</text><rect x="110" y="146" width="356.0" height="20" rx="4" fill="#EEF0F3"/><rect x="110" y="146" width="137.0" height="20" rx="4" fill="#E8A93E"/><text x="255.0" y="163.1" font-size="11.5" fill="#1A2233" font-weight="700">13.7%</text><text x="102" y="197.1" text-anchor="end" font-size="11.5" fill="#1A2233" font-weight="600">Repeat</text><rect x="110" y="180" width="356.0" height="20" rx="4" fill="#EEF0F3"/><rect x="110" y="180" width="233.0" height="20" rx="4" fill="#E8622C"/><text x="351.0" y="197.1" font-size="11.5" fill="#1A2233" font-weight="700">23.3%</text></svg>
+    </div>
+    </div>
+  </div>
+  <div class="card"><p style="margin:0; font-size:13px;">Super Loan alone drives 35.6% of regional business, with Smart Loan at 23.2%. On the retention side, Repeat (23.3%) is nearly double Top-Up (13.7%). Welcome Loan (3.5%) and MLAP (0.9%) are materially under-penetrated and represent the clearest headroom for fresh Core sourcing.</p></div>
+</section>
+
+<!-- ================= PAGE 5 ================= -->
+<section class="page" id="p5">
+  <div class="page-eyebrow">Page 5</div>
+  <h2 class="page-title">Retention Dependency Ranking</h2>
+  <div class="page-sub">Top 10 highest-dependency Area Offices highlighted</div>
+  <div class="card">
+    <div class="table-scroll"><table>
+      <thead><tr><th>Rank</th><th>Area Office</th><th class="num">Retention Amount (₹)</th><th class="num">Retention %</th>
+        <th class="num">Core %</th><th>Category</th><th class="num">Total Business (₹)</th></tr></thead>
+      <tbody><tr class="top10">
+        <td>1</td>
+        <td class="ao-name">Maddur</td>
+        <td class="num">₹3,56,65,000</td>
+        <td class="num">61.4%</td>
+        <td class="num">38.6%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">₹5,80,90,000</td>
+      </tr><tr class="top10">
+        <td>2</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="num">₹2,22,15,000</td>
+        <td class="num">59.2%</td>
+        <td class="num">40.8%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">₹3,75,15,000</td>
+      </tr><tr class="top10">
+        <td>3</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="num">₹3,67,05,000</td>
+        <td class="num">59.2%</td>
+        <td class="num">40.8%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">₹6,20,15,000</td>
+      </tr><tr class="top10">
+        <td>4</td>
+        <td class="ao-name">Tumakuru</td>
+        <td class="num">₹92,70,000</td>
+        <td class="num">58.0%</td>
+        <td class="num">42.0%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">₹1,59,95,000</td>
+      </tr><tr class="top10">
+        <td>5</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="num">₹1,96,55,000</td>
+        <td class="num">52.7%</td>
+        <td class="num">47.3%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">₹3,73,15,000</td>
+      </tr><tr class="top10">
+        <td>6</td>
+        <td class="ao-name">Davangere</td>
+        <td class="num">₹4,44,80,000</td>
+        <td class="num">51.9%</td>
+        <td class="num">48.1%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">₹8,57,05,000</td>
+      </tr><tr class="top10">
+        <td>7</td>
+        <td class="ao-name">Bellary</td>
+        <td class="num">₹2,06,10,000</td>
+        <td class="num">51.9%</td>
+        <td class="num">48.1%</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+        <td class="num">₹3,97,40,000</td>
+      </tr><tr class="top10">
+        <td>8</td>
+        <td class="ao-name">T Narasipura</td>
+        <td class="num">₹2,05,10,000</td>
+        <td class="num">48.4%</td>
+        <td class="num">51.6%</td>
+        <td><span class="badge badge-orange">🟠 Moderate Retention</span></td>
+        <td class="num">₹4,23,45,000</td>
+      </tr><tr class="top10">
+        <td>9</td>
+        <td class="ao-name">Ramanagara</td>
+        <td class="num">₹1,38,10,000</td>
+        <td class="num">37.1%</td>
+        <td class="num">62.9%</td>
+        <td><span class="badge badge-yellow">🟡 Balanced</span></td>
+        <td class="num">₹3,71,75,000</td>
+      </tr><tr class="top10">
+        <td>10</td>
+        <td class="ao-name">Chitradurga</td>
+        <td class="num">₹1,89,75,000</td>
+        <td class="num">35.0%</td>
+        <td class="num">65.0%</td>
+        <td><span class="badge badge-yellow">🟡 Balanced</span></td>
+        <td class="num">₹5,42,35,000</td>
+      </tr><tr class="">
+        <td>11</td>
+        <td class="ao-name">Vijayanagar</td>
+        <td class="num">₹1,19,00,000</td>
+        <td class="num">28.5%</td>
+        <td class="num">71.5%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">₹4,17,40,000</td>
+      </tr><tr class="">
+        <td>12</td>
+        <td class="ao-name">Mysore</td>
+        <td class="num">₹1,28,60,000</td>
+        <td class="num">26.5%</td>
+        <td class="num">73.5%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">₹4,85,15,000</td>
+      </tr><tr class="">
+        <td>13</td>
+        <td class="ao-name">Hubballi</td>
+        <td class="num">₹91,35,000</td>
+        <td class="num">25.3%</td>
+        <td class="num">74.7%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">₹3,61,15,000</td>
+      </tr><tr class="">
+        <td>14</td>
+        <td class="ao-name">Rammurthy Nagar</td>
+        <td class="num">₹57,80,000</td>
+        <td class="num">23.1%</td>
+        <td class="num">76.9%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">₹2,50,75,000</td>
+      </tr><tr class="">
+        <td>15</td>
+        <td class="ao-name">HSR Layout</td>
+        <td class="num">₹1,14,50,000</td>
+        <td class="num">6.7%</td>
+        <td class="num">93.3%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">₹17,05,90,000</td>
+      </tr><tr class="">
+        <td>16</td>
+        <td class="ao-name">Dharwad</td>
+        <td class="num">₹0</td>
+        <td class="num">0.0%</td>
+        <td class="num">100.0%</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+        <td class="num">₹8,40,000</td>
+      </tr></tbody>
+    </table></div>
+    <p style="margin-top:14px; font-size:13px;">Top 10 Retention-dependent AOs together account for ₹24.19 Cr of Retention business — 82.6% of all Retention sourcing in South Region.</p>
+  </div>
+</section>
+
+<!-- ================= PAGE 6 ================= -->
+<section class="page" id="p6">
+  <div class="page-eyebrow">Page 6</div>
+  <h2 class="page-title">Core Loan Champions</h2>
+  <div class="page-sub">Ranked by Core Loan contribution</div>
+  <div class="card">
+    <div class="table-scroll"><table>
+      <thead><tr><th>Rank</th><th>Area Office</th><th class="num">Core Loan (₹)</th><th class="num">Core %</th>
+        <th class="num">Retention %</th><th class="num">Total Business (₹)</th><th>Category</th></tr></thead>
+      <tbody><tr class="top10">
+        <td>1</td>
+        <td class="ao-name">Dharwad</td>
+        <td class="num">₹8,40,000</td>
+        <td class="num">100.0%</td>
+        <td class="num">0.0%</td>
+        <td class="num">₹8,40,000</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+      </tr><tr class="top10">
+        <td>2</td>
+        <td class="ao-name">HSR Layout</td>
+        <td class="num">₹15,91,40,000</td>
+        <td class="num">93.3%</td>
+        <td class="num">6.7%</td>
+        <td class="num">₹17,05,90,000</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+      </tr><tr class="top10">
+        <td>3</td>
+        <td class="ao-name">Rammurthy Nagar</td>
+        <td class="num">₹1,92,95,000</td>
+        <td class="num">76.9%</td>
+        <td class="num">23.1%</td>
+        <td class="num">₹2,50,75,000</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+      </tr><tr class="">
+        <td>4</td>
+        <td class="ao-name">Hubballi</td>
+        <td class="num">₹2,69,80,000</td>
+        <td class="num">74.7%</td>
+        <td class="num">25.3%</td>
+        <td class="num">₹3,61,15,000</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+      </tr><tr class="">
+        <td>5</td>
+        <td class="ao-name">Mysore</td>
+        <td class="num">₹3,56,55,000</td>
+        <td class="num">73.5%</td>
+        <td class="num">26.5%</td>
+        <td class="num">₹4,85,15,000</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+      </tr><tr class="">
+        <td>6</td>
+        <td class="ao-name">Vijayanagar</td>
+        <td class="num">₹2,98,40,000</td>
+        <td class="num">71.5%</td>
+        <td class="num">28.5%</td>
+        <td class="num">₹4,17,40,000</td>
+        <td><span class="badge badge-green">🟢 Healthy</span></td>
+      </tr><tr class="">
+        <td>7</td>
+        <td class="ao-name">Chitradurga</td>
+        <td class="num">₹3,52,60,000</td>
+        <td class="num">65.0%</td>
+        <td class="num">35.0%</td>
+        <td class="num">₹5,42,35,000</td>
+        <td><span class="badge badge-yellow">🟡 Balanced</span></td>
+      </tr><tr class="">
+        <td>8</td>
+        <td class="ao-name">Ramanagara</td>
+        <td class="num">₹2,33,65,000</td>
+        <td class="num">62.9%</td>
+        <td class="num">37.1%</td>
+        <td class="num">₹3,71,75,000</td>
+        <td><span class="badge badge-yellow">🟡 Balanced</span></td>
+      </tr><tr class="">
+        <td>9</td>
+        <td class="ao-name">T Narasipura</td>
+        <td class="num">₹2,18,35,000</td>
+        <td class="num">51.6%</td>
+        <td class="num">48.4%</td>
+        <td class="num">₹4,23,45,000</td>
+        <td><span class="badge badge-orange">🟠 Moderate Retention</span></td>
+      </tr><tr class="">
+        <td>10</td>
+        <td class="ao-name">Bellary</td>
+        <td class="num">₹1,91,30,000</td>
+        <td class="num">48.1%</td>
+        <td class="num">51.9%</td>
+        <td class="num">₹3,97,40,000</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+      </tr><tr class="">
+        <td>11</td>
+        <td class="ao-name">Davangere</td>
+        <td class="num">₹4,12,25,000</td>
+        <td class="num">48.1%</td>
+        <td class="num">51.9%</td>
+        <td class="num">₹8,57,05,000</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+      </tr><tr class="">
+        <td>12</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="num">₹1,76,60,000</td>
+        <td class="num">47.3%</td>
+        <td class="num">52.7%</td>
+        <td class="num">₹3,73,15,000</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+      </tr><tr class="">
+        <td>13</td>
+        <td class="ao-name">Tumakuru</td>
+        <td class="num">₹67,25,000</td>
+        <td class="num">42.0%</td>
+        <td class="num">58.0%</td>
+        <td class="num">₹1,59,95,000</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+      </tr><tr class="">
+        <td>14</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="num">₹2,53,10,000</td>
+        <td class="num">40.8%</td>
+        <td class="num">59.2%</td>
+        <td class="num">₹6,20,15,000</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+      </tr><tr class="">
+        <td>15</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="num">₹1,53,00,000</td>
+        <td class="num">40.8%</td>
+        <td class="num">59.2%</td>
+        <td class="num">₹3,75,15,000</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+      </tr><tr class="">
+        <td>16</td>
+        <td class="ao-name">Maddur</td>
+        <td class="num">₹2,24,25,000</td>
+        <td class="num">38.6%</td>
+        <td class="num">61.4%</td>
+        <td class="num">₹5,80,90,000</td>
+        <td><span class="badge badge-red">🔴 High Retention Dependency</span></td>
+      </tr></tbody>
+    </table></div>
+    <p style="margin-top:14px; font-size:13px;">HSR Layout is the standout Core engine at ₹15.91 Cr (93.3% Core) — 31.8% of all Core sourcing in South Region. Excluding HSR Layout, regional Core share falls to 54.8%.</p>
+  </div>
+</section>
+
+<!-- ================= PAGE 7 ================= -->
+<section class="page" id="p7">
+  <div class="page-eyebrow">Page 7</div>
+  <h2 class="page-title">Core % Heat Map by AO and Month</h2>
+  <div class="page-sub">Green = High Core &middot; Yellow = Balanced &middot; Red = High Retention (sorted worst-first)</div>
+  <div class="card">
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Area Office</th><th>Feb</th><th>Mar</th><th>Apr</th><th>May</th><th>Jun</th><th>Jul</th>
+        <th class="num">6M Core %</th><th class="num">Δ Feb→Jul</th><th>Direction</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td class="ao-name">Maddur</td>
+        <td class="heat-cell" style="background:rgb(232,184,46);color:#0B1F3A">50%</td><td class="heat-cell" style="background:rgb(222,117,59);color:#FFFFFF">21%</td><td class="heat-cell" style="background:rgb(225,141,55);color:#0B1F3A">31%</td><td class="heat-cell" style="background:rgb(227,150,53);color:#0B1F3A">35%</td><td class="heat-cell" style="background:rgb(227,153,52);color:#0B1F3A">36%</td><td class="heat-cell" style="background:rgb(212,182,50);color:#0B1F3A">55%</td>
+        <td class="num">38.6%</td>
+        <td class="num num-pos">5.3%</td>
+        <td><span class="badge badge-green badge-sm">▲ Core improving</span></td>
+      </tr><tr>
+        <td>2</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="heat-cell" style="background:rgb(230,173,48);color:#0B1F3A">45%</td><td class="heat-cell" style="background:rgb(225,142,54);color:#0B1F3A">32%</td><td class="heat-cell" style="background:rgb(230,172,49);color:#0B1F3A">44%</td><td class="heat-cell" style="background:rgb(230,175,48);color:#0B1F3A">46%</td><td class="heat-cell" style="background:rgb(221,183,48);color:#0B1F3A">53%</td><td class="heat-cell" style="background:rgb(223,129,57);color:#FFFFFF">26%</td>
+        <td class="num">40.8%</td>
+        <td class="num num-neg">-18.7%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>3</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="heat-cell" style="background:rgb(204,181,51);color:#0B1F3A">57%</td><td class="heat-cell" style="background:rgb(230,173,48);color:#0B1F3A">45%</td><td class="heat-cell" style="background:rgb(227,151,53);color:#0B1F3A">35%</td><td class="heat-cell" style="background:rgb(229,163,50);color:#0B1F3A">40%</td><td class="heat-cell" style="background:rgb(225,139,55);color:#0B1F3A">30%</td><td class="heat-cell" style="background:rgb(225,143,54);color:#0B1F3A">32%</td>
+        <td class="num">40.8%</td>
+        <td class="num num-neg">-25.1%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>4</td>
+        <td class="ao-name">Tumakuru</td>
+        <td class="heat-cell" style="background:rgb(117,169,68);color:#FFFFFF">78%</td><td class="heat-cell" style="background:rgb(231,181,47);color:#0B1F3A">48%</td><td class="heat-cell" style="background:rgb(221,116,60);color:#FFFFFF">20%</td><td class="heat-cell" style="background:rgb(220,106,62);color:#FFFFFF">16%</td><td class="heat-cell" style="background:rgb(228,158,51);color:#0B1F3A">38%</td><td class="heat-cell" style="background:rgb(230,169,49);color:#0B1F3A">43%</td>
+        <td class="num">42.0%</td>
+        <td class="num num-neg">-35.4%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>5</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="heat-cell" style="background:rgb(231,176,48);color:#0B1F3A">46%</td><td class="heat-cell" style="background:rgb(230,175,48);color:#0B1F3A">46%</td><td class="heat-cell" style="background:rgb(215,183,49);color:#0B1F3A">54%</td><td class="heat-cell" style="background:rgb(230,172,48);color:#0B1F3A">45%</td><td class="heat-cell" style="background:rgb(217,183,49);color:#0B1F3A">54%</td><td class="heat-cell" style="background:rgb(227,151,53);color:#0B1F3A">35%</td>
+        <td class="num">47.3%</td>
+        <td class="num num-neg">-10.5%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>6</td>
+        <td class="ao-name">Davangere</td>
+        <td class="heat-cell" style="background:rgb(196,180,53);color:#0B1F3A">59%</td><td class="heat-cell" style="background:rgb(230,173,48);color:#0B1F3A">45%</td><td class="heat-cell" style="background:rgb(227,154,52);color:#0B1F3A">37%</td><td class="heat-cell" style="background:rgb(231,178,47);color:#0B1F3A">47%</td><td class="heat-cell" style="background:rgb(231,177,48);color:#0B1F3A">47%</td><td class="heat-cell" style="background:rgb(216,183,49);color:#0B1F3A">54%</td>
+        <td class="num">48.1%</td>
+        <td class="num num-neg">-5.0%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>7</td>
+        <td class="ao-name">Bellary</td>
+        <td class="heat-cell" style="background:rgb(227,153,52);color:#0B1F3A">36%</td><td class="heat-cell" style="background:rgb(165,176,59);color:#0B1F3A">67%</td><td class="heat-cell" style="background:rgb(226,184,47);color:#0B1F3A">51%</td><td class="heat-cell" style="background:rgb(231,175,48);color:#0B1F3A">46%</td><td class="heat-cell" style="background:rgb(226,147,54);color:#0B1F3A">33%</td><td class="heat-cell" style="background:rgb(206,181,51);color:#0B1F3A">56%</td>
+        <td class="num">48.1%</td>
+        <td class="num num-pos">20.0%</td>
+        <td><span class="badge badge-green badge-sm">▲ Core improving</span></td>
+      </tr><tr>
+        <td>8</td>
+        <td class="ao-name">T Narasipura</td>
+        <td class="heat-cell" style="background:rgb(225,184,47);color:#0B1F3A">52%</td><td class="heat-cell" style="background:rgb(227,154,52);color:#0B1F3A">37%</td><td class="heat-cell" style="background:rgb(227,155,52);color:#0B1F3A">37%</td><td class="heat-cell" style="background:rgb(124,170,67);color:#FFFFFF">77%</td><td class="heat-cell" style="background:rgb(182,178,56);color:#0B1F3A">63%</td><td class="heat-cell" style="background:rgb(224,184,48);color:#0B1F3A">52%</td>
+        <td class="num">51.6%</td>
+        <td class="num num-pos">0.2%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>9</td>
+        <td class="ao-name">Ramanagara</td>
+        <td class="heat-cell" style="background:rgb(135,171,65);color:#FFFFFF">74%</td><td class="heat-cell" style="background:rgb(168,176,58);color:#0B1F3A">66%</td><td class="heat-cell" style="background:rgb(215,183,49);color:#0B1F3A">54%</td><td class="heat-cell" style="background:rgb(225,184,47);color:#0B1F3A">52%</td><td class="heat-cell" style="background:rgb(214,183,49);color:#0B1F3A">54%</td><td class="heat-cell" style="background:rgb(146,173,63);color:#0B1F3A">71%</td>
+        <td class="num">62.9%</td>
+        <td class="num num-neg">-2.8%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>10</td>
+        <td class="ao-name">Chitradurga</td>
+        <td class="heat-cell" style="background:rgb(123,170,67);color:#FFFFFF">77%</td><td class="heat-cell" style="background:rgb(157,175,60);color:#0B1F3A">69%</td><td class="heat-cell" style="background:rgb(138,172,64);color:#FFFFFF">73%</td><td class="heat-cell" style="background:rgb(176,177,57);color:#0B1F3A">64%</td><td class="heat-cell" style="background:rgb(232,185,46);color:#0B1F3A">50%</td><td class="heat-cell" style="background:rgb(185,178,55);color:#0B1F3A">62%</td>
+        <td class="num">65.0%</td>
+        <td class="num num-neg">-15.5%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>11</td>
+        <td class="ao-name">Vijayanagar</td>
+        <td class="heat-cell" style="background:rgb(174,177,57);color:#0B1F3A">64%</td><td class="heat-cell" style="background:rgb(229,164,50);color:#0B1F3A">41%</td><td class="heat-cell" style="background:rgb(163,175,59);color:#0B1F3A">67%</td><td class="heat-cell" style="background:rgb(51,160,81);color:#FFFFFF">95%</td><td class="heat-cell" style="background:rgb(103,167,71);color:#FFFFFF">82%</td><td class="heat-cell" style="background:rgb(144,173,63);color:#0B1F3A">72%</td>
+        <td class="num">71.5%</td>
+        <td class="num num-pos">7.6%</td>
+        <td><span class="badge badge-green badge-sm">▲ Core improving</span></td>
+      </tr><tr>
+        <td>12</td>
+        <td class="ao-name">Mysore</td>
+        <td class="heat-cell" style="background:rgb(94,166,73);color:#FFFFFF">84%</td><td class="heat-cell" style="background:rgb(162,175,60);color:#0B1F3A">68%</td><td class="heat-cell" style="background:rgb(231,179,47);color:#0B1F3A">48%</td><td class="heat-cell" style="background:rgb(129,171,66);color:#FFFFFF">76%</td><td class="heat-cell" style="background:rgb(139,172,64);color:#FFFFFF">73%</td><td class="heat-cell" style="background:rgb(94,166,73);color:#FFFFFF">84%</td>
+        <td class="num">73.5%</td>
+        <td class="num num-pos">0.0%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>13</td>
+        <td class="ao-name">Hubballi</td>
+        <td class="heat-cell" style="background:rgb(131,171,66);color:#FFFFFF">75%</td><td class="heat-cell" style="background:rgb(167,176,59);color:#0B1F3A">66%</td><td class="heat-cell" style="background:rgb(91,165,73);color:#FFFFFF">85%</td><td class="heat-cell" style="background:rgb(98,166,72);color:#FFFFFF">83%</td><td class="heat-cell" style="background:rgb(134,171,65);color:#FFFFFF">74%</td><td class="heat-cell" style="background:rgb(152,174,61);color:#0B1F3A">70%</td>
+        <td class="num">74.7%</td>
+        <td class="num num-neg">-5.2%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>14</td>
+        <td class="ao-name">Rammurthy Nagar</td>
+        <td class="heat-cell" style="background:rgb(122,170,67);color:#FFFFFF">77%</td><td class="heat-cell" style="background:rgb(135,171,65);color:#FFFFFF">74%</td><td class="heat-cell" style="background:rgb(112,168,69);color:#FFFFFF">80%</td><td class="heat-cell" style="background:rgb(134,171,65);color:#FFFFFF">74%</td><td class="heat-cell" style="background:rgb(103,167,71);color:#FFFFFF">82%</td><td class="heat-cell" style="background:rgb(139,172,64);color:#FFFFFF">73%</td>
+        <td class="num">76.9%</td>
+        <td class="num num-neg">-4.4%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>15</td>
+        <td class="ao-name">HSR Layout</td>
+        <td class="heat-cell" style="background:rgb(47,159,82);color:#FFFFFF">96%</td><td class="heat-cell" style="background:rgb(67,162,78);color:#FFFFFF">91%</td><td class="heat-cell" style="background:rgb(65,162,78);color:#FFFFFF">92%</td><td class="heat-cell" style="background:rgb(54,160,80);color:#FFFFFF">94%</td><td class="heat-cell" style="background:rgb(64,162,79);color:#FFFFFF">92%</td><td class="heat-cell" style="background:rgb(48,159,82);color:#FFFFFF">96%</td>
+        <td class="num">93.3%</td>
+        <td class="num num-neg">-0.3%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>16</td>
+        <td class="ao-name">Dharwad</td>
+        <td class="heat-cell" style="background:#EEF0F3;color:#9AA1AC">–</td><td class="heat-cell" style="background:#EEF0F3;color:#9AA1AC">–</td><td class="heat-cell" style="background:#EEF0F3;color:#9AA1AC">–</td><td class="heat-cell" style="background:#EEF0F3;color:#9AA1AC">–</td><td class="heat-cell" style="background:#EEF0F3;color:#9AA1AC">–</td><td class="heat-cell" style="background:rgb(31,157,85);color:#FFFFFF">100%</td>
+        <td class="num">100.0%</td>
+        <td class="num num-pos">—</td>
+        <td><span class="badge badge-grey badge-sm">n/a</span></td>
+      </tr></tbody>
+    </table></div>
+    <p style="margin-top:14px; font-size:13px;">Read worst-to-best top-down. 7 Area Offices sit below 50% Core for the full six months. 8 AOs show Core % falling between Feb and Jul — these are actively drifting into Retention dependency.</p>
+  </div>
+</section>
+
+<!-- ================= PAGE 8 ================= -->
+<section class="page" id="p8">
+  <div class="page-eyebrow">Page 8</div>
+  <h2 class="page-title">Month-on-Month AO Trend</h2>
+  <div class="page-sub">Core % trajectory (Feb–Jul 2026) with in-row sparklines</div>
+  <div class="card">
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Area Office</th><th>Core % Sparkline (Feb→Jul)</th><th class="num">Jul Core %</th>
+        <th class="num">Jul Retention %</th><th>6M Direction</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td class="ao-name">Maddur</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:25px;background:#E8622C"></span><span class="spark-bar" style="height:11px;background:#D64545"></span><span class="spark-bar" style="height:16px;background:#E8622C"></span><span class="spark-bar" style="height:18px;background:#E8622C"></span><span class="spark-bar" style="height:18px;background:#E8622C"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span></span></td>
+        <td class="num">55.0%</td>
+        <td class="num">45.0%</td>
+        <td><span class="badge badge-green badge-sm">▲ Core improving</span></td>
+      </tr><tr>
+        <td>2</td>
+        <td class="ao-name">Belagavi</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:24px;background:#E8622C"></span><span class="spark-bar" style="height:17px;background:#E8622C"></span><span class="spark-bar" style="height:24px;background:#E8622C"></span><span class="spark-bar" style="height:24px;background:#E8622C"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:14px;background:#D64545"></span></span></td>
+        <td class="num">25.9%</td>
+        <td class="num">74.1%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>3</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:22px;background:#E8622C"></span><span class="spark-bar" style="height:17px;background:#E8622C"></span><span class="spark-bar" style="height:20px;background:#E8622C"></span><span class="spark-bar" style="height:15px;background:#E8622C"></span><span class="spark-bar" style="height:16px;background:#E8622C"></span></span></td>
+        <td class="num">31.8%</td>
+        <td class="num">68.2%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>4</td>
+        <td class="ao-name">Tumakuru</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:17px;background:#E8622C"></span><span class="spark-bar" style="height:7px;background:#D64545"></span><span class="spark-bar" style="height:6px;background:#D64545"></span><span class="spark-bar" style="height:14px;background:#E8622C"></span><span class="spark-bar" style="height:15px;background:#E8622C"></span></span></td>
+        <td class="num">43.1%</td>
+        <td class="num">56.9%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>5</td>
+        <td class="ao-name">KR Nagar</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:24px;background:#E8622C"></span><span class="spark-bar" style="height:24px;background:#E8622C"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:23px;background:#E8622C"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:18px;background:#E8622C"></span></span></td>
+        <td class="num">35.5%</td>
+        <td class="num">64.5%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>6</td>
+        <td class="ao-name">Davangere</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:21px;background:#E8622C"></span><span class="spark-bar" style="height:17px;background:#E8622C"></span><span class="spark-bar" style="height:22px;background:#E8622C"></span><span class="spark-bar" style="height:22px;background:#E8622C"></span><span class="spark-bar" style="height:26px;background:#0EA5A0"></span></span></td>
+        <td class="num">54.1%</td>
+        <td class="num">45.9%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>7</td>
+        <td class="ao-name">Bellary</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:15px;background:#E8622C"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:22px;background:#0EA5A0"></span><span class="spark-bar" style="height:19px;background:#E8622C"></span><span class="spark-bar" style="height:14px;background:#E8622C"></span><span class="spark-bar" style="height:24px;background:#0EA5A0"></span></span></td>
+        <td class="num">56.4%</td>
+        <td class="num">43.6%</td>
+        <td><span class="badge badge-green badge-sm">▲ Core improving</span></td>
+      </tr><tr>
+        <td>8</td>
+        <td class="ao-name">T Narasipura</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:19px;background:#0EA5A0"></span><span class="spark-bar" style="height:13px;background:#E8622C"></span><span class="spark-bar" style="height:14px;background:#E8622C"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:23px;background:#0EA5A0"></span><span class="spark-bar" style="height:19px;background:#0EA5A0"></span></span></td>
+        <td class="num">52.0%</td>
+        <td class="num">48.0%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>9</td>
+        <td class="ao-name">Ramanagara</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:25px;background:#0EA5A0"></span><span class="spark-bar" style="height:20px;background:#0EA5A0"></span><span class="spark-bar" style="height:20px;background:#0EA5A0"></span><span class="spark-bar" style="height:21px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span></span></td>
+        <td class="num">71.4%</td>
+        <td class="num">28.6%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>10</td>
+        <td class="ao-name">Chitradurga</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:25px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span><span class="spark-bar" style="height:23px;background:#0EA5A0"></span><span class="spark-bar" style="height:18px;background:#0EA5A0"></span><span class="spark-bar" style="height:22px;background:#0EA5A0"></span></span></td>
+        <td class="num">61.7%</td>
+        <td class="num">38.3%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>11</td>
+        <td class="ao-name">Vijayanagar</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:19px;background:#0EA5A0"></span><span class="spark-bar" style="height:12px;background:#E8622C"></span><span class="spark-bar" style="height:20px;background:#0EA5A0"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:24px;background:#0EA5A0"></span><span class="spark-bar" style="height:21px;background:#0EA5A0"></span></span></td>
+        <td class="num">71.9%</td>
+        <td class="num">28.1%</td>
+        <td><span class="badge badge-green badge-sm">▲ Core improving</span></td>
+      </tr><tr>
+        <td>12</td>
+        <td class="ao-name">Mysore</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:22px;background:#0EA5A0"></span><span class="spark-bar" style="height:16px;background:#E8622C"></span><span class="spark-bar" style="height:25px;background:#0EA5A0"></span><span class="spark-bar" style="height:24px;background:#0EA5A0"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span></span></td>
+        <td class="num">84.3%</td>
+        <td class="num">15.7%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>13</td>
+        <td class="ao-name">Hubballi</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:25px;background:#0EA5A0"></span><span class="spark-bar" style="height:22px;background:#0EA5A0"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span><span class="spark-bar" style="height:24px;background:#0EA5A0"></span><span class="spark-bar" style="height:23px;background:#0EA5A0"></span></span></td>
+        <td class="num">69.9%</td>
+        <td class="num">30.1%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>14</td>
+        <td class="ao-name">Rammurthy Nagar</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:26px;background:#0EA5A0"></span><span class="spark-bar" style="height:25px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span><span class="spark-bar" style="height:25px;background:#0EA5A0"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:25px;background:#0EA5A0"></span></span></td>
+        <td class="num">73.1%</td>
+        <td class="num">26.9%</td>
+        <td><span class="badge badge-red badge-sm">▼ Retention rising</span></td>
+      </tr><tr>
+        <td>15</td>
+        <td class="ao-name">HSR Layout</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:28px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span><span class="spark-bar" style="height:27px;background:#0EA5A0"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span></span></td>
+        <td class="num">95.8%</td>
+        <td class="num">4.2%</td>
+        <td><span class="badge badge-yellow badge-sm">► Stable</span></td>
+      </tr><tr>
+        <td>16</td>
+        <td class="ao-name">Dharwad</td>
+        <td><span class="sparkline"><span class="spark-bar" style="height:6px;background:#D64545"></span><span class="spark-bar" style="height:6px;background:#D64545"></span><span class="spark-bar" style="height:6px;background:#D64545"></span><span class="spark-bar" style="height:6px;background:#D64545"></span><span class="spark-bar" style="height:6px;background:#D64545"></span><span class="spark-bar" style="height:28px;background:#0EA5A0"></span></span></td>
+        <td class="num">100.0%</td>
+        <td class="num">0.0%</td>
+        <td><span class="badge badge-grey badge-sm">n/a</span></td>
+      </tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ================= PAGE 9 ================= -->
+<section class="page" id="p9">
+  <div class="page-eyebrow">Page 9</div>
+  <h2 class="page-title">Risk Analysis</h2>
+  <div class="page-sub">Risk score = Retention dependency + declining Core trend + below-region Core % + below-median business scale</div>
+  <div class="card">
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Area Office</th><th class="num">Retention %</th><th class="num">Core %</th>
+        <th class="num">Total Business (₹)</th><th class="num">Core Trend Δ</th><th class="num">Risk Score</th><th>Risk Level</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td class="ao-name">Tumakuru</td>
+        <td class="num">58.0%</td>
+        <td class="num">42.0%</td>
+        <td class="num">₹1,59,95,000</td>
+        <td class="num num-neg">-11.1%</td>
+        <td class="num">6</td>
+        <td><span class="badge badge-red">🔴 HIGH RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Tumakuru derives 58.0% of its ₹1.60 Cr business from Retention (Top-Up + Repeat) and Core sourcing has fallen 11.1% between Feb–Apr and May–Jul. Fresh customer acquisition is critically low — immediate sourcing intervention required.</td></tr><tr>
+        <td>2</td>
+        <td class="ao-name">Bellary</td>
+        <td class="num">51.9%</td>
+        <td class="num">48.1%</td>
+        <td class="num">₹3,97,40,000</td>
+        <td class="num num-neg">-7.4%</td>
+        <td class="num">6</td>
+        <td><span class="badge badge-red">🔴 HIGH RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Bellary derives 51.9% of its ₹3.97 Cr business from Retention (Top-Up + Repeat) and Core sourcing has fallen 7.4% between Feb–Apr and May–Jul. Fresh customer acquisition is critically low — immediate sourcing intervention required.</td></tr><tr>
+        <td>3</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="num">59.2%</td>
+        <td class="num">40.8%</td>
+        <td class="num">₹6,20,15,000</td>
+        <td class="num num-neg">-13.0%</td>
+        <td class="num">5</td>
+        <td><span class="badge badge-red">🔴 HIGH RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Kalaburagi derives 59.2% of its ₹6.20 Cr business from Retention (Top-Up + Repeat) and Core sourcing has fallen 13.0% between Feb–Apr and May–Jul. Fresh customer acquisition is critically low — immediate sourcing intervention required.</td></tr><tr>
+        <td>4</td>
+        <td class="ao-name">Maddur</td>
+        <td class="num">61.4%</td>
+        <td class="num">38.6%</td>
+        <td class="num">₹5,80,90,000</td>
+        <td class="num num-pos">9.1%</td>
+        <td class="num">4</td>
+        <td><span class="badge badge-orange">🟠 MEDIUM RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Maddur derives 61.4% of its ₹5.81 Cr business from Retention (Top-Up + Repeat) while Core sourcing has improved 9.1% quarter-on-quarter. Fresh acquisition is below regional standard — close monitoring and a Core sourcing plan required.</td></tr><tr>
+        <td>5</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="num">59.2%</td>
+        <td class="num">40.8%</td>
+        <td class="num">₹3,75,15,000</td>
+        <td class="num num-pos">3.4%</td>
+        <td class="num">4</td>
+        <td><span class="badge badge-orange">🟠 MEDIUM RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Belagavi derives 59.2% of its ₹3.75 Cr business from Retention (Top-Up + Repeat) while Core sourcing has improved 3.4% quarter-on-quarter. Fresh acquisition is below regional standard — close monitoring and a Core sourcing plan required.</td></tr><tr>
+        <td>6</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="num">52.7%</td>
+        <td class="num">47.3%</td>
+        <td class="num">₹3,73,15,000</td>
+        <td class="num num-neg">-2.7%</td>
+        <td class="num">4</td>
+        <td><span class="badge badge-orange">🟠 MEDIUM RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">KR Nagar derives 52.7% of its ₹3.73 Cr business from Retention (Top-Up + Repeat). Fresh acquisition is below regional standard — close monitoring and a Core sourcing plan required.</td></tr><tr>
+        <td>7</td>
+        <td class="ao-name">Ramanagara</td>
+        <td class="num">37.1%</td>
+        <td class="num">62.9%</td>
+        <td class="num">₹3,71,75,000</td>
+        <td class="num num-neg">-5.9%</td>
+        <td class="num">4</td>
+        <td><span class="badge badge-orange">🟠 MEDIUM RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Ramanagara derives 37.1% of its ₹3.72 Cr business from Retention (Top-Up + Repeat) and Core sourcing has fallen 5.9% between Feb–Apr and May–Jul. Fresh acquisition is below regional standard — close monitoring and a Core sourcing plan required.</td></tr><tr>
+        <td>8</td>
+        <td class="ao-name">Davangere</td>
+        <td class="num">51.9%</td>
+        <td class="num">48.1%</td>
+        <td class="num">₹8,57,05,000</td>
+        <td class="num num-pos">2.8%</td>
+        <td class="num">3</td>
+        <td><span class="badge badge-orange">🟠 MEDIUM RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Davangere derives 51.9% of its ₹8.57 Cr business from Retention (Top-Up + Repeat). Fresh acquisition is below regional standard — close monitoring and a Core sourcing plan required.</td></tr><tr>
+        <td>9</td>
+        <td class="ao-name">T Narasipura</td>
+        <td class="num">48.4%</td>
+        <td class="num">51.6%</td>
+        <td class="num">₹4,23,45,000</td>
+        <td class="num num-pos">22.4%</td>
+        <td class="num">2</td>
+        <td><span class="badge badge-yellow">🟡 WATCH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">T Narasipura derives 48.4% of its ₹4.23 Cr business from Retention (Top-Up + Repeat) while Core sourcing has improved 22.4% quarter-on-quarter. Broadly stable; keep Core sourcing under review.</td></tr><tr>
+        <td>10</td>
+        <td class="ao-name">Chitradurga</td>
+        <td class="num">35.0%</td>
+        <td class="num">65.0%</td>
+        <td class="num">₹5,42,35,000</td>
+        <td class="num num-neg">-14.4%</td>
+        <td class="num">2</td>
+        <td><span class="badge badge-yellow">🟡 WATCH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Chitradurga derives 35.0% of its ₹5.42 Cr business from Retention (Top-Up + Repeat) and Core sourcing has fallen 14.4% between Feb–Apr and May–Jul. Broadly stable; keep Core sourcing under review.</td></tr><tr>
+        <td>11</td>
+        <td class="ao-name">Hubballi</td>
+        <td class="num">25.3%</td>
+        <td class="num">74.7%</td>
+        <td class="num">₹3,61,15,000</td>
+        <td class="num num-pos">1.6%</td>
+        <td class="num">1</td>
+        <td><span class="badge badge-yellow">🟡 WATCH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Hubballi derives 25.3% of its ₹3.61 Cr business from Retention (Top-Up + Repeat). Broadly stable; keep Core sourcing under review.</td></tr><tr>
+        <td>12</td>
+        <td class="ao-name">Rammurthy Nagar</td>
+        <td class="num">23.1%</td>
+        <td class="num">76.9%</td>
+        <td class="num">₹2,50,75,000</td>
+        <td class="num num-neg">-0.9%</td>
+        <td class="num">1</td>
+        <td><span class="badge badge-yellow">🟡 WATCH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Rammurthy Nagar derives 23.1% of its ₹2.51 Cr business from Retention (Top-Up + Repeat). Broadly stable; keep Core sourcing under review.</td></tr><tr>
+        <td>13</td>
+        <td class="ao-name">Dharwad</td>
+        <td class="num">0.0%</td>
+        <td class="num">100.0%</td>
+        <td class="num">₹8,40,000</td>
+        <td class="num num-pos">—</td>
+        <td class="num">1</td>
+        <td><span class="badge badge-yellow">🟡 WATCH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Dharwad derives 0.0% of its ₹0.08 Cr business from Retention (Top-Up + Repeat) while Core sourcing has improved  quarter-on-quarter. Broadly stable; keep Core sourcing under review.</td></tr><tr>
+        <td>14</td>
+        <td class="ao-name">Vijayanagar</td>
+        <td class="num">28.5%</td>
+        <td class="num">71.5%</td>
+        <td class="num">₹4,17,40,000</td>
+        <td class="num num-pos">29.1%</td>
+        <td class="num">0</td>
+        <td><span class="badge badge-green">🟢 LOW RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Vijayanagar derives 28.5% of its ₹4.17 Cr business from Retention (Top-Up + Repeat) while Core sourcing has improved 29.1% quarter-on-quarter. Healthy fresh-acquisition engine; protect and replicate this model.</td></tr><tr>
+        <td>15</td>
+        <td class="ao-name">Mysore</td>
+        <td class="num">26.5%</td>
+        <td class="num">73.5%</td>
+        <td class="num">₹4,85,15,000</td>
+        <td class="num num-pos">9.7%</td>
+        <td class="num">0</td>
+        <td><span class="badge badge-green">🟢 LOW RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Mysore derives 26.5% of its ₹4.85 Cr business from Retention (Top-Up + Repeat) while Core sourcing has improved 9.7% quarter-on-quarter. Healthy fresh-acquisition engine; protect and replicate this model.</td></tr><tr>
+        <td>16</td>
+        <td class="ao-name">HSR Layout</td>
+        <td class="num">6.7%</td>
+        <td class="num">93.3%</td>
+        <td class="num">₹17,05,90,000</td>
+        <td class="num num-pos">1.2%</td>
+        <td class="num">0</td>
+        <td><span class="badge badge-green">🟢 LOW RISK</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">HSR Layout derives 6.7% of its ₹17.06 Cr business from Retention (Top-Up + Repeat). Healthy fresh-acquisition engine; protect and replicate this model.</td></tr></tbody>
+    </table></div>
+    <p style="margin-top:14px; font-size:13px; font-weight:600;">RISK SUMMARY:  3 HIGH RISK  ·  5 MEDIUM RISK  ·  5 WATCH  ·  3 LOW RISK.  High + Medium risk AOs carry ₹37,35,50,000 of business (47.1% of the region).</p>
+  </div>
+</section>
+
+<!-- ================= PAGE 10 ================= -->
+<section class="page" id="p10">
+  <div class="page-eyebrow">Page 10</div>
+  <h2 class="page-title">Top 10 Core Sourcing Opportunities</h2>
+  <div class="page-sub">Gap = regional product share applied to each AO's own business volume, less what that AO actually sourced</div>
+  <div class="card">
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Opportunity</th><th>Area Office</th><th class="num">Current Sourcing (₹)</th>
+        <th class="num">Benchmark (₹)</th><th class="num">Uplift Potential (₹)</th><th class="num">% of AO Business</th><th>Priority</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td>Increase Super Loan sourcing</td>
+        <td class="ao-name">HSR Layout</td>
+        <td class="num">₹2,74,00,000</td>
+        <td class="num">₹6,06,70,930</td>
+        <td class="num highlight-num">₹3,32,70,930</td>
+        <td class="num">19.5%</td>
+        <td><span class="badge badge-red">🔴 CRITICAL</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Lift Super Loan in HSR Layout from ₹2,74,00,000 to the regional benchmark of ₹6,06,70,930 over the next two quarters.</td></tr><tr>
+        <td>2</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">Davangere</td>
+        <td class="num">₹0</td>
+        <td class="num">₹1,98,59,550</td>
+        <td class="num highlight-num">₹1,98,59,550</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-orange">🟠 HIGH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in Davangere. Launch the product, train the RO team and set a first-quarter target of ₹99,29,775.</td></tr><tr>
+        <td>3</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="num">₹0</td>
+        <td class="num">₹1,43,70,107</td>
+        <td class="num highlight-num">₹1,43,70,107</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-orange">🟠 HIGH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in Kalaburagi. Launch the product, train the RO team and set a first-quarter target of ₹71,85,053.</td></tr><tr>
+        <td>4</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">Maddur</td>
+        <td class="num">₹0</td>
+        <td class="num">₹1,34,60,606</td>
+        <td class="num highlight-num">₹1,34,60,606</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-orange">🟠 HIGH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in Maddur. Launch the product, train the RO team and set a first-quarter target of ₹67,30,303.</td></tr><tr>
+        <td>5</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">Chitradurga</td>
+        <td class="num">₹0</td>
+        <td class="num">₹1,25,67,326</td>
+        <td class="num highlight-num">₹1,25,67,326</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-orange">🟠 HIGH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in Chitradurga. Launch the product, train the RO team and set a first-quarter target of ₹62,83,663.</td></tr><tr>
+        <td>6</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">T Narasipura</td>
+        <td class="num">₹0</td>
+        <td class="num">₹98,12,177</td>
+        <td class="num highlight-num">₹98,12,177</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-yellow">🟡 MEDIUM</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in T Narasipura. Launch the product, train the RO team and set a first-quarter target of ₹49,06,089.</td></tr><tr>
+        <td>7</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">Bellary</td>
+        <td class="num">₹0</td>
+        <td class="num">₹92,08,547</td>
+        <td class="num highlight-num">₹92,08,547</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-yellow">🟡 MEDIUM</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in Bellary. Launch the product, train the RO team and set a first-quarter target of ₹46,04,273.</td></tr><tr>
+        <td>8</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="num">₹0</td>
+        <td class="num">₹86,92,970</td>
+        <td class="num highlight-num">₹86,92,970</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-yellow">🟡 MEDIUM</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in Belagavi. Launch the product, train the RO team and set a first-quarter target of ₹43,46,485.</td></tr><tr>
+        <td>9</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="num">₹0</td>
+        <td class="num">₹86,46,626</td>
+        <td class="num highlight-num">₹86,46,626</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-yellow">🟡 MEDIUM</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in KR Nagar. Launch the product, train the RO team and set a first-quarter target of ₹43,23,313.</td></tr><tr>
+        <td>10</td>
+        <td>Increase Smart Loan sourcing</td>
+        <td class="ao-name">Ramanagara</td>
+        <td class="num">₹0</td>
+        <td class="num">₹86,14,185</td>
+        <td class="num highlight-num">₹86,14,185</td>
+        <td class="num">23.2%</td>
+        <td><span class="badge badge-yellow">🟡 MEDIUM</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="7">Smart Loan is currently NOT sourced in Ramanagara. Launch the product, train the RO team and set a first-quarter target of ₹43,07,093.</td></tr></tbody>
+    </table></div>
+    <div class="verdict">TOTAL IDENTIFIED CORE-SOURCING UPLIFT FROM THE TOP 10 OPPORTUNITIES:  ₹13.85 Cr  —  equivalent to 17.5% of current six-month regional business. Capturing even half would lift regional Core share from 63.0% to roughly 66.0%.</div>
+  </div>
+  <div class="card">
+    <h3>Retention Dependency Reduction — Top 5 Priority Area Offices</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Area Office</th><th class="num">Current Retention (₹)</th><th class="num">Top-Up Component (₹)</th>
+        <th class="num">Retention %</th><th class="num">Target Retention %</th><th>Priority</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td class="ao-name">Maddur</td>
+        <td class="num">₹3,56,65,000</td>
+        <td class="num">₹76,40,000</td>
+        <td class="num">61.4%</td>
+        <td class="num">40.0%</td>
+        <td><span class="badge badge-red">🔴 CRITICAL</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="6">Hold Retention volume flat and grow Core so Retention share falls from 61.4% to 40.0% — requires roughly ₹3,10,72,500 of incremental Core sourcing.</td></tr><tr>
+        <td>2</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="num">₹2,22,15,000</td>
+        <td class="num">₹74,80,000</td>
+        <td class="num">59.2%</td>
+        <td class="num">40.0%</td>
+        <td><span class="badge badge-red">🔴 CRITICAL</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="6">Hold Retention volume flat and grow Core so Retention share falls from 59.2% to 40.0% — requires roughly ₹1,80,22,500 of incremental Core sourcing.</td></tr><tr>
+        <td>3</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="num">₹3,67,05,000</td>
+        <td class="num">₹1,07,05,000</td>
+        <td class="num">59.2%</td>
+        <td class="num">40.0%</td>
+        <td><span class="badge badge-red">🔴 CRITICAL</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="6">Hold Retention volume flat and grow Core so Retention share falls from 59.2% to 40.0% — requires roughly ₹2,97,47,500 of incremental Core sourcing.</td></tr><tr>
+        <td>4</td>
+        <td class="ao-name">Tumakuru</td>
+        <td class="num">₹92,70,000</td>
+        <td class="num">₹43,40,000</td>
+        <td class="num">58.0%</td>
+        <td class="num">40.0%</td>
+        <td><span class="badge badge-red">🔴 CRITICAL</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="6">Hold Retention volume flat and grow Core so Retention share falls from 58.0% to 40.0% — requires roughly ₹71,80,000 of incremental Core sourcing.</td></tr><tr>
+        <td>5</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="num">₹1,96,55,000</td>
+        <td class="num">₹59,15,000</td>
+        <td class="num">52.7%</td>
+        <td class="num">40.0%</td>
+        <td><span class="badge badge-orange">🟠 HIGH</span></td>
+      </tr>
+      <tr class="comment-row"><td></td><td colspan="6">Hold Retention volume flat and grow Core so Retention share falls from 52.7% to 40.0% — requires roughly ₹1,18,22,500 of incremental Core sourcing.</td></tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+<!-- ================= PAGE 11 ================= -->
+<section class="page" id="p11">
+  <div class="page-eyebrow">Page 11</div>
+  <h2 class="page-title">Core Summary</h2>
+  <div class="grid-4">
+    <div class="stat-card"><div class="label">Total Business</div><div class="value">₹79.30 Cr</div></div>
+    <div class="stat-card"><div class="label">Core Loan</div><div class="value">63.0%</div></div>
+    <div class="stat-card"><div class="label">Retention</div><div class="value">37.0%</div></div>
+    <div class="stat-card"><div class="label">High-Retention AOs</div><div class="value">7</div></div>
+  </div>
+  <div class="grid-2">
+    <div class="card ceo-para">
+      <h3>Executive Summary — South Region, February to July 2026</h3>
+      <p>During the last six months South Region generated ₹79.30 Cr of disbursement across 4,523 loans and 16 Area Offices, at an average of ₹13.22 Cr per month. Core Loans (Super, Welcome, Smart and MLAP) contributed 63.0% — ₹50.00 Cr — while Retention products (Top-Up and Repeat) contributed 37.0%, or ₹29.30 Cr.</p><p>The regional headline masks a wide spread at branch level. 7 Area Offices are highly dependent on Retention business, with Maddur at 61.4% the most exposed, while 6 Area Offices maintain a healthy Core Loan portfolio above 70%. A further 3 sit in the balanced-to-moderate band and could move either way.</p><p>Concentration is a second risk. HSR Layout alone accounts for ₹15.91 Cr, or 31.8%, of all Core sourcing in the region. Excluding HSR Layout, regional Core share falls from 63.0% to 54.8% — meaning the wider branch network is close to an even Core-Retention split.</p><p>The direction of travel is, however, encouraging. Core share moved from 61.7% in February–April to 64.4% in May–July, a gain of +2.6%. Monthly business peaked at ₹15.13 Cr in Mar-26 and closed July at ₹13.00 Cr, +2.3% against February.</p><p>Product depth is the binding constraint. Super Loan drives 35.6% of business and Smart Loan 23.2%, but Smart Loan is not sourced at all in several large Area Offices. Welcome Loan (3.5%) and MLAP (0.9%) are barely present. Bringing every Area Office to the regional product benchmark represents an identified Core-sourcing opportunity of ₹13.85 Cr.</p><p>Although Retention has meaningfully supported volume through the period, increasing fresh Core Loan sourcing is essential for long-term, sustainable portfolio expansion. Immediate focus should be on improving Super Loan, Welcome Loan, Smart Loan and MLAP sourcing in the high-dependency branches, with a target of moving every Area Office above 50% Core within two quarters and above the regional average of 63.0% within four.</p>
+    </div>
+    <div class="card">
+      <h3>Immediate Management Actions</h3>
+      <ol class="ceo-actions"><li>Launch Smart Loan in the Area Offices where it is not sourced at all — the single largest identified Core gap (see Page 10).</li><li>Put Tumakuru, Bellary and Kalaburagi — the three highest risk scores — on a monthly Core-sourcing review with branch-level targets.</li><li>Cap Top-Up share in the five highest-dependency Area Offices and hold Retention volume flat while Core is grown.</li><li>Replicate the HSR Layout sourcing model (93.3% Core) across the Growth Potential quadrant AOs on Page 12.</li><li>Reset the regional target: every Area Office above 50% Core within two quarters, above 63.0% within four.</li></ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PAGE 12 ================= -->
+<section class="page" id="p12">
+  <div class="page-eyebrow">Page 12</div>
+  <h2 class="page-title">AO Portfolio Matrix</h2>
+  <div class="page-sub">X = Core Loan % &middot; Y = Total Business &middot; Thresholds = regional Core % (63.0%) and median AO business (₹4.07 Cr)</div>
+  <div class="card">
+    <h3>2×2 Portfolio Positioning</h3>
+    <div class="matrix-wrap" style="--tx:63.05%; --ty:74.03%;">
+      <div class="matrix-dot" style="left:93.3%; top:4.0%; background:#1F9D55"
+        title="HSR Layout — Core 93.3%, ₹17.06 Cr">
+        <span class="matrix-dot-label">HSR Layout</span></div><div class="matrix-dot" style="left:48.1%; top:49.8%; background:#E8622C"
+        title="Davangere — Core 48.1%, ₹8.57 Cr">
+        <span class="matrix-dot-label">Davangere</span></div><div class="matrix-dot" style="left:40.8%; top:62.6%; background:#E8622C"
+        title="Kalaburagi — Core 40.8%, ₹6.20 Cr">
+        <span class="matrix-dot-label">Kalaburagi</span></div><div class="matrix-dot" style="left:38.6%; top:64.7%; background:#E8622C"
+        title="Maddur — Core 38.6%, ₹5.81 Cr">
+        <span class="matrix-dot-label">Maddur</span></div><div class="matrix-dot" style="left:65.0%; top:66.8%; background:#1F9D55"
+        title="Chitradurga — Core 65.0%, ₹5.42 Cr">
+        <span class="matrix-dot-label">Chitradurga</span></div><div class="matrix-dot" style="left:73.5%; top:69.8%; background:#1F9D55"
+        title="Mysore — Core 73.5%, ₹4.85 Cr">
+        <span class="matrix-dot-label">Mysore</span></div><div class="matrix-dot" style="left:51.6%; top:73.2%; background:#E8622C"
+        title="T Narasipura — Core 51.6%, ₹4.23 Cr">
+        <span class="matrix-dot-label">T Narasipura</span></div><div class="matrix-dot" style="left:71.5%; top:73.5%; background:#1F9D55"
+        title="Vijayanagar — Core 71.5%, ₹4.17 Cr">
+        <span class="matrix-dot-label">Vijayanagar</span></div><div class="matrix-dot" style="left:48.1%; top:74.6%; background:#D64545"
+        title="Bellary — Core 48.1%, ₹3.97 Cr">
+        <span class="matrix-dot-label">Bellary</span></div><div class="matrix-dot" style="left:40.8%; top:75.8%; background:#D64545"
+        title="Belagavi — Core 40.8%, ₹3.75 Cr">
+        <span class="matrix-dot-label">Belagavi</span></div><div class="matrix-dot" style="left:47.3%; top:75.9%; background:#D64545"
+        title="KR Nagar — Core 47.3%, ₹3.73 Cr">
+        <span class="matrix-dot-label">KR Nagar</span></div><div class="matrix-dot" style="left:62.9%; top:76.0%; background:#D64545"
+        title="Ramanagara — Core 62.9%, ₹3.72 Cr">
+        <span class="matrix-dot-label">Ramanagara</span></div><div class="matrix-dot" style="left:74.7%; top:76.5%; background:#0EA5A0"
+        title="Hubballi — Core 74.7%, ₹3.61 Cr">
+        <span class="matrix-dot-label">Hubballi</span></div><div class="matrix-dot" style="left:76.9%; top:82.5%; background:#0EA5A0"
+        title="Rammurthy Nagar — Core 76.9%, ₹2.51 Cr">
+        <span class="matrix-dot-label">Rammurthy Nagar</span></div><div class="matrix-dot" style="left:42.0%; top:87.4%; background:#D64545"
+        title="Tumakuru — Core 42.0%, ₹1.60 Cr">
+        <span class="matrix-dot-label">Tumakuru</span></div><div class="matrix-dot" style="left:98.0%; top:95.5%; background:#0EA5A0"
+        title="Dharwad — Core 100.0%, ₹0.08 Cr">
+        <span class="matrix-dot-label">Dharwad</span></div>
+      <div class="matrix-axis-label" style="bottom:4px; right:8px;">Core % →</div>
+      <div class="matrix-axis-label" style="top:4px; left:8px;">↑ Total Business</div>
+    </div>
+    <div class="quad-grid"><div class="quad-card" style="border-left-color:#1F9D55">
+        <div class="quad-head"><span class="quad-dot" style="background:#1F9D55"></span>⭐ BEST PERFORMING</div>
+        <div class="quad-def">High Core + High Business &middot; 4 AOs</div>
+        <div class="quad-aos">HSR Layout, Chitradurga, Mysore, Vijayanagar</div>
+      </div><div class="quad-card" style="border-left-color:#E8622C">
+        <div class="quad-head"><span class="quad-dot" style="background:#E8622C"></span>⚠️ HIGH DEPENDENCY</div>
+        <div class="quad-def">High Retention + High Business &middot; 4 AOs</div>
+        <div class="quad-aos">Davangere, Kalaburagi, Maddur, T Narasipura</div>
+      </div><div class="quad-card" style="border-left-color:#0EA5A0">
+        <div class="quad-head"><span class="quad-dot" style="background:#0EA5A0"></span>🌱 GROWTH POTENTIAL</div>
+        <div class="quad-def">High Core + Low Business &middot; 3 AOs</div>
+        <div class="quad-aos">Hubballi, Rammurthy Nagar, Dharwad</div>
+      </div><div class="quad-card" style="border-left-color:#D64545">
+        <div class="quad-head"><span class="quad-dot" style="background:#D64545"></span>🚨 IMMEDIATE INTERVENTION</div>
+        <div class="quad-def">Low Core + Low Business &middot; 5 AOs</div>
+        <div class="quad-aos">Bellary, Belagavi, KR Nagar, Ramanagara, Tumakuru</div>
+      </div></div>
+  </div>
+  <div class="card">
+    <h3>Full AO Positioning Table</h3>
+    <div class="table-scroll"><table>
+      <thead><tr><th>#</th><th>Area Office</th><th class="num">Core %</th><th class="num">Retention %</th>
+        <th class="num">Total Business (₹)</th><th>Portfolio Quadrant</th></tr></thead>
+      <tbody><tr>
+        <td>1</td>
+        <td class="ao-name">HSR Layout</td>
+        <td class="num">93.3%</td>
+        <td class="num">6.7%</td>
+        <td class="num">₹17,05,90,000</td>
+        <td><span class="badge badge-teal">⭐ Best Performing (High Core + High Business)</span></td>
+      </tr><tr>
+        <td>2</td>
+        <td class="ao-name">Davangere</td>
+        <td class="num">48.1%</td>
+        <td class="num">51.9%</td>
+        <td class="num">₹8,57,05,000</td>
+        <td><span class="badge badge-orange">⚠️ High Dependency (High Retention + High Business)</span></td>
+      </tr><tr>
+        <td>3</td>
+        <td class="ao-name">Kalaburagi</td>
+        <td class="num">40.8%</td>
+        <td class="num">59.2%</td>
+        <td class="num">₹6,20,15,000</td>
+        <td><span class="badge badge-orange">⚠️ High Dependency (High Retention + High Business)</span></td>
+      </tr><tr>
+        <td>4</td>
+        <td class="ao-name">Maddur</td>
+        <td class="num">38.6%</td>
+        <td class="num">61.4%</td>
+        <td class="num">₹5,80,90,000</td>
+        <td><span class="badge badge-orange">⚠️ High Dependency (High Retention + High Business)</span></td>
+      </tr><tr>
+        <td>5</td>
+        <td class="ao-name">Chitradurga</td>
+        <td class="num">65.0%</td>
+        <td class="num">35.0%</td>
+        <td class="num">₹5,42,35,000</td>
+        <td><span class="badge badge-teal">⭐ Best Performing (High Core + High Business)</span></td>
+      </tr><tr>
+        <td>6</td>
+        <td class="ao-name">Mysore</td>
+        <td class="num">73.5%</td>
+        <td class="num">26.5%</td>
+        <td class="num">₹4,85,15,000</td>
+        <td><span class="badge badge-teal">⭐ Best Performing (High Core + High Business)</span></td>
+      </tr><tr>
+        <td>7</td>
+        <td class="ao-name">T Narasipura</td>
+        <td class="num">51.6%</td>
+        <td class="num">48.4%</td>
+        <td class="num">₹4,23,45,000</td>
+        <td><span class="badge badge-orange">⚠️ High Dependency (High Retention + High Business)</span></td>
+      </tr><tr>
+        <td>8</td>
+        <td class="ao-name">Vijayanagar</td>
+        <td class="num">71.5%</td>
+        <td class="num">28.5%</td>
+        <td class="num">₹4,17,40,000</td>
+        <td><span class="badge badge-teal">⭐ Best Performing (High Core + High Business)</span></td>
+      </tr><tr>
+        <td>9</td>
+        <td class="ao-name">Bellary</td>
+        <td class="num">48.1%</td>
+        <td class="num">51.9%</td>
+        <td class="num">₹3,97,40,000</td>
+        <td><span class="badge badge-red">🚨 Immediate Intervention (Low Core + Low Business)</span></td>
+      </tr><tr>
+        <td>10</td>
+        <td class="ao-name">Belagavi</td>
+        <td class="num">40.8%</td>
+        <td class="num">59.2%</td>
+        <td class="num">₹3,75,15,000</td>
+        <td><span class="badge badge-red">🚨 Immediate Intervention (Low Core + Low Business)</span></td>
+      </tr><tr>
+        <td>11</td>
+        <td class="ao-name">KR Nagar</td>
+        <td class="num">47.3%</td>
+        <td class="num">52.7%</td>
+        <td class="num">₹3,73,15,000</td>
+        <td><span class="badge badge-red">🚨 Immediate Intervention (Low Core + Low Business)</span></td>
+      </tr><tr>
+        <td>12</td>
+        <td class="ao-name">Ramanagara</td>
+        <td class="num">62.9%</td>
+        <td class="num">37.1%</td>
+        <td class="num">₹3,71,75,000</td>
+        <td><span class="badge badge-red">🚨 Immediate Intervention (Low Core + Low Business)</span></td>
+      </tr><tr>
+        <td>13</td>
+        <td class="ao-name">Hubballi</td>
+        <td class="num">74.7%</td>
+        <td class="num">25.3%</td>
+        <td class="num">₹3,61,15,000</td>
+        <td><span class="badge badge-green">🌱 Growth Potential (High Core + Low Business)</span></td>
+      </tr><tr>
+        <td>14</td>
+        <td class="ao-name">Rammurthy Nagar</td>
+        <td class="num">76.9%</td>
+        <td class="num">23.1%</td>
+        <td class="num">₹2,50,75,000</td>
+        <td><span class="badge badge-green">🌱 Growth Potential (High Core + Low Business)</span></td>
+      </tr><tr>
+        <td>15</td>
+        <td class="ao-name">Tumakuru</td>
+        <td class="num">42.0%</td>
+        <td class="num">58.0%</td>
+        <td class="num">₹1,59,95,000</td>
+        <td><span class="badge badge-red">🚨 Immediate Intervention (Low Core + Low Business)</span></td>
+      </tr><tr>
+        <td>16</td>
+        <td class="ao-name">Dharwad</td>
+        <td class="num">100.0%</td>
+        <td class="num">0.0%</td>
+        <td class="num">₹8,40,000</td>
+        <td><span class="badge badge-green">🌱 Growth Potential (High Core + Low Business)</span></td>
+      </tr></tbody>
+    </table></div>
+  </div>
+</section>
+
+</div>
+
+<footer>South Region 6-Month Business Review &middot; February – July 2026 &middot; Generated from workbook sheets P1–P12</footer>
+
+</body>
+</html>
